@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: Retraceur - 5.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/retraceur/coeur/issues\n"
 "POT-Creation-Date: 2026-12-13T01:33:47+00:00\n"
-"PO-Revision-Date: 2026-12-13 16:03+0100\n"
+"PO-Revision-Date: 2026-12-14 13:44+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: fr\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Poedit 2.3.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #: wp-activate.php:26 wp-includes/deprecated.php:15854
 #: wp-includes/deprecated.php:15888 wp-includes/deprecated.php:15928
@@ -277,8 +277,9 @@ msgid ""
 "Property \"%1$s\" is not a valid property for ability \"%2$s\". Please check "
 "the %3$s class for allowed properties."
 msgstr ""
-"La propriété « %1$s » n'est pas une propriété valide pour la capacité « %2$s "
-"». Veuillez vérifier la classe %3$s pour connaître les propriétés autorisées."
+"La propriété « %1$s » n'est pas une propriété valide pour la capacité "
+"« %2$s ». Veuillez vérifier la classe %3$s pour connaître les propriétés "
+"autorisées."
 
 #: wp-includes/abilities-api/class-wp-ability.php:287
 msgid "The ability properties must contain a `label` string."
@@ -1771,9 +1772,9 @@ msgstr "Page d’accueil du blog"
 
 #: wp-includes/block-template-utils.php:164
 msgid ""
-"Displays the latest posts as either the site homepage or as the \"Posts page"
-"\" as defined under reading settings. If it exists, the Front Page template "
-"overrides this template when posts are shown on the homepage."
+"Displays the latest posts as either the site homepage or as the \"Posts "
+"page\" as defined under reading settings. If it exists, the Front Page "
+"template overrides this template when posts are shown on the homepage."
 msgstr ""
 "Affiche les derniers articles sur la page définie comme étant votre page "
 "d’accueil du blog dans les réglages de lecture. S’il existe, le gabarit de "
@@ -1907,8 +1908,8 @@ msgstr "Archives des dates"
 
 #: wp-includes/block-template-utils.php:200
 msgid ""
-"Displays a post archive when a specific date is visited (e.g., example."
-"com/2023/)."
+"Displays a post archive when a specific date is visited (e.g., example.com/"
+"2023/)."
 msgstr ""
 "Affiche une page d’archive de publications quand une date spécifique est "
 "visitée (p. ex. : exemple.com/2023/)."
@@ -2272,11 +2273,13 @@ msgstr "par %s"
 #: wp-includes/blocks/latest-posts.php:175
 #, php-format
 msgid ""
-"… <a class=\"wp-block-latest-posts__read-more\" href=\"%1$s\" rel=\"noopener"
-"\">Read more<span class=\"screen-reader-text\">: %2$s</span></a>"
+"… <a class=\"wp-block-latest-posts__read-more\" href=\"%1$s\" "
+"rel=\"noopener\">Read more<span class=\"screen-reader-text\">: %2$s</span></"
+"a>"
 msgstr ""
-"… <a class=\"wp-block-latest-posts__read-more\" href=\"%1$s\" rel=\"noopener"
-"\">Lire la suite<span class=\"screen-reader-text\"> : %2$s</span></a>"
+"… <a class=\"wp-block-latest-posts__read-more\" href=\"%1$s\" "
+"rel=\"noopener\">Lire la suite<span class=\"screen-reader-text\"> : %2$s</"
+"span></a>"
 
 #: wp-includes/blocks/latest-posts.php:183
 #: wp-includes/blocks/latest-posts.php:196
@@ -3412,8 +3415,8 @@ msgstr "Le nom de l’icône doit être une chaîne."
 #: wp-includes/class-wp-icons-registry.php:79
 msgid "Icon name must be namespaced in the form \"collection/icon-name\"."
 msgstr ""
-"Le nom de l’icône doit être défini dans un espace de noms ayant la forme « "
-"collection/nom-de-l’icône »."
+"Le nom de l’icône doit être défini dans un espace de noms ayant la forme "
+"« collection/nom-de-l’icône »."
 
 #: wp-includes/class-wp-icons-registry.php:91
 msgid "Icon names must not contain uppercase characters."
@@ -4521,14 +4524,8 @@ msgstr ""
 
 #: wp-includes/class-wp-query.php:1582
 msgctxt "Comma-separated list of search stopwords in your language"
-msgid ""
-"about,an,are,as,at,be,by,com,for,from,how,in,is,it,of,on,or,that,the,this,to,"
-"was,what,when,where,who,will,with,www"
-msgstr ""
-"le,la,les,de,des,un,uns,une,unes,et,a,à,il,elle,on,ne,je,tu,nous,vous,ils,"
-"elles,son,sa,ses,que,quoi,se,qui,ce,cette,dans,en,du,au,aux,pour,pas,sur,y,"
-"ou,où,si,ton,ta,te,mon,ma,tout,toute,tous,toutes,ça,ni,www,com,fr,par,sur,"
-"par,dans,mais,vos,votre,vôtre,c,d,j,,l,m,n,s,t,sans,toi,moi,lui,leur,leurs"
+msgid "about,an,are,as,at,be,by,com,for,from,how,in,is,it,of,on,or,that,the,this,to,was,what,when,where,who,will,with,www"
+msgstr "le,la,les,de,des,un,uns,une,unes,et,a,à,il,elle,on,ne,je,tu,nous,vous,ils,elles,son,sa,ses,que,quoi,se,qui,ce,cette,dans,en,du,au,aux,pour,pas,sur,y,ou,où,si,ton,ta,te,mon,ma,tout,toute,tous,toutes,ça,ni,www,com,fr,par,sur,par,dans,mais,vos,votre,vôtre,c,d,j,,l,m,n,s,t,sans,toi,moi,lui,leur,leurs"
 
 #. translators: 1: Deprecated argument key, 2: Valid argument key.
 #: wp-includes/class-wp-query.php:1940 wp-includes/class-wp-user-query.php:407
@@ -4912,8 +4909,8 @@ msgid ""
 "Cannot supply a fetchpriority `%1$s` for script `%2$s` because it is an "
 "alias (it lacks a `src` value)."
 msgstr ""
-"Impossible de fournir une priorité de récupération `%1$s` pour le script `"
-"%2$s` car il s'agit d'un alias (il manque une valeur `src`)."
+"Impossible de fournir une priorité de récupération `%1$s` pour le script "
+"`%2$s` car il s'agit d'un alias (il manque une valeur `src`)."
 
 #. translators: 1: 'module_dependencies', 2: Script handle.
 #: wp-includes/class-wp-scripts.php:938
@@ -6184,12 +6181,8 @@ msgstr "'tain't,'twere,'twas,'tis,'twill,'til,'bout,'nuff,'round,'cause,'em"
 
 #: wp-includes/formatting.php:131
 msgctxt "Comma-separated list of replacement words in your language"
-msgid ""
-"&#8217;tain&#8217;t,&#8217;twere,&#8217;twas,&#8217;tis,&#8217;twill,&#8217;"
-"til,&#8217;bout,&#8217;nuff,&#8217;round,&#8217;cause,&#8217;em"
-msgstr ""
-"&#8217;tain&#8217;t,&#8217;twere,&#8217;twas,&#8217;tis,&#8217;twill,&#8217;"
-"til,&#8217;bout,&#8217;nuff,&#8217;round,&#8217;cause,&#8217;em"
+msgid "&#8217;tain&#8217;t,&#8217;twere,&#8217;twas,&#8217;tis,&#8217;twill,&#8217;til,&#8217;bout,&#8217;nuff,&#8217;round,&#8217;cause,&#8217;em"
+msgstr "&#8217;tain&#8217;t,&#8217;twere,&#8217;twas,&#8217;tis,&#8217;twill,&#8217;til,&#8217;bout,&#8217;nuff,&#8217;round,&#8217;cause,&#8217;em"
 
 #. translators: %s: Time duration in second or seconds.
 #: wp-includes/formatting.php:3952 wp-includes/functions.php:569
@@ -12397,8 +12390,8 @@ msgstr "Vous devez définir un terme à rechercher pour ordonner par pertinence.
 #: wp-includes/rest-api/endpoints/class-wp-rest-revisions-controller.php:255
 msgid "You need to define an include parameter to order by include."
 msgstr ""
-"Vous devez définir un paramètre d’inclusion pour ordonner avec <em lang=\"en"
-"\">include</em>."
+"Vous devez définir un paramètre d’inclusion pour ordonner avec <em "
+"lang=\"en\">include</em>."
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:589
 #: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:904
@@ -14299,8 +14292,8 @@ msgstr "Le chargement a échoué."
 #, php-format
 msgid "Please try uploading this file with the %1$sbrowser uploader%2$s."
 msgstr ""
-"Merci d’essayer de charger ce fichier à l’aide de l’%1$soutil de chargement"
-"%2$s."
+"Merci d’essayer de charger ce fichier à l’aide de l’%1$soutil de "
+"chargement%2$s."
 
 #. translators: %s: File name.
 #: wp-includes/script-loader.php:878
@@ -15510,8 +15503,8 @@ msgid ""
 "use the Retraceur built-in updater, please use the `GitHub Theme URI` header "
 "tag instead."
 msgstr ""
-"%1$s défini la balise `Update URI` de l’entête du thème mais ne filtre pas `"
-"%2$s`. Pour utiliser l’outil de mise à jour intégré à Retraceur, merci "
+"%1$s défini la balise `Update URI` de l’entête du thème mais ne filtre pas "
+"`%2$s`. Pour utiliser l’outil de mise à jour intégré à Retraceur, merci "
 "d’utiliser la balise d’entête `GitHub Theme URI` à la place."
 
 #. translators: %d: Number of available Retraceur updates.
@@ -15880,8 +15873,8 @@ msgstr "<strong>Erreur :</strong> l’adresse de courriel est incorrecte."
 #: wp-includes/user.php:3572 wp-includes/user.php:3735
 #, php-format
 msgid ""
-"<strong>Error:</strong> This email address is already registered. <a href="
-"\"%s\">Log in</a> with this address or choose another one."
+"<strong>Error:</strong> This email address is already registered. <a "
+"href=\"%s\">Log in</a> with this address or choose another one."
 msgstr ""
 "<strong>Erreur :</strong> cette adresse de courriel est déjà enregistrée. <a "
 "href=\"%s\">Connectez-vous</a> avec cette adresse ou choisissez-en une autre."
@@ -16660,8 +16653,8 @@ msgstr "La confirmation d’inscription vous sera envoyée par courriel."
 #: wp-login.php:1210
 #, php-format
 msgid ""
-"Check your email for the confirmation link, then visit the <a href=\"%s"
-"\">login page</a>."
+"Check your email for the confirmation link, then visit the <a "
+"href=\"%s\">login page</a>."
 msgstr ""
 "Vérifiez vos courriels pour le lien de confirmation puis rendez-vous sur la "
 "<a href=\"%s\">page de connexion</a>."
@@ -16670,8 +16663,8 @@ msgstr ""
 #: wp-login.php:1220
 #, php-format
 msgid ""
-"Registration complete. Please check your email, then visit the <a href=\"%s"
-"\">login page</a>."
+"Registration complete. Please check your email, then visit the <a "
+"href=\"%s\">login page</a>."
 msgstr ""
 "Enregistrement terminé. Vérifiez vos courriels puis rendez-vous sur la <a "
 "href=\"%s\">page de connexion</a>."
@@ -18832,985 +18825,3 @@ msgstr "75%"
 msgctxt "Dimension size name"
 msgid "100%"
 msgstr "100%"
-
-#~ msgid "The site home URL."
-#~ msgstr "L’URL de l‘accueil du site."
-
-#~ msgid "The Retraceur installation URL."
-#~ msgstr "L’URL d’installation de Retraceur"
-
-#~ msgid "The site language locale code."
-#~ msgstr "Code de localisation linguistique du site."
-
-#~ msgid "The Retraceur version."
-#~ msgstr "La version de Retraceur."
-
-#~ msgid "The user ID."
-#~ msgstr "L’Identifiant du·de la contributeur·rice"
-
-#~ msgid "The display name of the user."
-#~ msgstr "Le nom d‘affichage du·de la contributeur·rice."
-
-#~ msgid "The URL-friendly name for the user."
-#~ msgstr "Nom du·de la contributeur·rice adapté pour une URL."
-
-#~ msgid "The login username for the user."
-#~ msgstr "Le nom d’utilisateur·rice du·de la contributeur·rice."
-
-#~ msgid "The roles assigned to the user."
-#~ msgstr "Rôles assignés au·à la contributeur·rice."
-
-#~ msgid ""
-#~ "The site's runtime environment classification (can be one of these: "
-#~ "production, staging, development, local)."
-#~ msgstr ""
-#~ "Le type d’environnement d’exécution du site (soit l’un de ces types : "
-#~ "production, pré-production, développement, local)"
-
-#~ msgctxt "icon label"
-#~ msgid "Add Card"
-#~ msgstr "Ajouter une carte"
-
-#~ msgctxt "icon label"
-#~ msgid "Add Submenu"
-#~ msgstr "Ajouter un sous-menu"
-
-#~ msgctxt "icon label"
-#~ msgid "Add Template"
-#~ msgstr "Ajouter un gabarit"
-
-#~ msgctxt "icon label"
-#~ msgid "Align Center"
-#~ msgstr "Centrer"
-
-#~ msgctxt "icon label"
-#~ msgid "Align Justify"
-#~ msgstr "Alignement Justifié"
-
-#~ msgctxt "icon label"
-#~ msgid "Align Left"
-#~ msgstr "Aligner à gauche"
-
-#~ msgctxt "icon label"
-#~ msgid "Align None"
-#~ msgstr "Aucun alignement"
-
-#~ msgctxt "icon label"
-#~ msgid "Align Right"
-#~ msgstr "Aligner à droite"
-
-#~ msgctxt "icon label"
-#~ msgid "Archive"
-#~ msgstr "Archive"
-
-#~ msgctxt "icon label"
-#~ msgid "Aspect Ratio"
-#~ msgstr "Rapport hauteur/largeur"
-
-#~ msgctxt "icon label"
-#~ msgid "Background"
-#~ msgstr "Arrière-plan"
-
-#~ msgctxt "icon label"
-#~ msgid "Backup"
-#~ msgstr "Sauvegarde"
-
-#~ msgctxt "icon label"
-#~ msgid "Bell Unread"
-#~ msgstr "Sonnerie « Non lu »"
-
-#~ msgctxt "icon label"
-#~ msgid "Border"
-#~ msgstr "Bordure"
-
-#~ msgctxt "icon label"
-#~ msgid "Box"
-#~ msgstr "Boîte"
-
-#~ msgctxt "icon label"
-#~ msgid "Breadcrumbs"
-#~ msgstr "Fil d’ariane"
-
-#~ msgctxt "icon label"
-#~ msgid "Brush"
-#~ msgstr "Brosse"
-
-#~ msgctxt "icon label"
-#~ msgid "Bug"
-#~ msgstr "Anomalie"
-
-#~ msgctxt "icon label"
-#~ msgid "Button"
-#~ msgstr "Bouton"
-
-#~ msgctxt "icon label"
-#~ msgid "Buttons"
-#~ msgstr "Boutons"
-
-#~ msgctxt "icon label"
-#~ msgid "Cancel Circle Filled"
-#~ msgstr "Annuler le cercle rempli"
-
-#~ msgctxt "icon label"
-#~ msgid "Caption"
-#~ msgstr "Légende"
-
-#~ msgctxt "icon label"
-#~ msgid "Caution Filled"
-#~ msgstr "Marque d’attention remplie"
-
-#~ msgctxt "icon label"
-#~ msgid "Classic"
-#~ msgstr "Classique"
-
-#~ msgctxt "icon label"
-#~ msgid "Close Small"
-#~ msgstr "Fermeture (petite)"
-
-#~ msgctxt "icon label"
-#~ msgid "Close"
-#~ msgstr "Fermeture"
-
-#~ msgctxt "icon label"
-#~ msgid "Cloud Download"
-#~ msgstr "Téléchargement"
-
-#~ msgctxt "icon label"
-#~ msgid "Cloud Upload"
-#~ msgstr "Chargement"
-
-#~ msgctxt "icon label"
-#~ msgid "Cloud"
-#~ msgstr "Nuage"
-
-#~ msgctxt "icon label"
-#~ msgid "Code"
-#~ msgstr "Code"
-
-#~ msgctxt "icon label"
-#~ msgid "Cog"
-#~ msgstr "Rouage"
-
-#~ msgctxt "icon label"
-#~ msgid "Color"
-#~ msgstr "Couleur"
-
-#~ msgctxt "icon label"
-#~ msgid "Column"
-#~ msgstr "Colonne"
-
-#~ msgctxt "icon label"
-#~ msgid "Columns"
-#~ msgstr "Colonnes"
-
-#~ msgctxt "icon label"
-#~ msgid "Comment Author Avatar"
-#~ msgstr "Photo de profil de l’auteur·rice du commentaire"
-
-#~ msgctxt "icon label"
-#~ msgid "Comment Author Name"
-#~ msgstr "Nom de l’auteur·rice du commentaire"
-
-#~ msgctxt "icon label"
-#~ msgid "Comment Content"
-#~ msgstr "Contenu du commentaire"
-
-#~ msgctxt "icon label"
-#~ msgid "Comment Edit Link"
-#~ msgstr "Lien de modification du commentaire"
-
-#~ msgctxt "icon label"
-#~ msgid "Comment Reply Link"
-#~ msgstr "Lien de réponse au commentaire"
-
-#~ msgctxt "icon label"
-#~ msgid "Connection"
-#~ msgstr "Connexion"
-
-#~ msgctxt "icon label"
-#~ msgid "Copy Small"
-#~ msgstr "Copier (petit)"
-
-#~ msgctxt "icon label"
-#~ msgid "Copy"
-#~ msgstr "Copier"
-
-#~ msgctxt "icon label"
-#~ msgid "Corner All"
-#~ msgstr "Coin (tous)"
-
-#~ msgctxt "icon label"
-#~ msgid "Corner Bottom Left"
-#~ msgstr "Coin (bas gauche)"
-
-#~ msgctxt "icon label"
-#~ msgid "Corner Bottom Right"
-#~ msgstr "Coin (bas droit)"
-
-#~ msgctxt "icon label"
-#~ msgid "Corner Top Left"
-#~ msgstr "Coin (haut gauche)"
-
-#~ msgctxt "icon label"
-#~ msgid "Corner Top Right"
-#~ msgstr "Coin (haut droit)"
-
-#~ msgctxt "icon label"
-#~ msgid "Crop"
-#~ msgstr "Recadrer"
-
-#~ msgctxt "icon label"
-#~ msgid "Currency Dollar"
-#~ msgstr "Monnaie (dollar)"
-
-#~ msgctxt "icon label"
-#~ msgid "Currency Euro"
-#~ msgstr "Monnaie (euro)"
-
-#~ msgctxt "icon label"
-#~ msgid "Currency Pound"
-#~ msgstr "Monnaie (livre)"
-
-#~ msgctxt "icon label"
-#~ msgid "Custom Link"
-#~ msgstr "Lien personnalisé"
-
-#~ msgctxt "icon label"
-#~ msgid "Custom Post Type"
-#~ msgstr "type de publication personnalisé"
-
-#~ msgctxt "icon label"
-#~ msgid "Dashboard"
-#~ msgstr "Tableau de bord"
-
-#~ msgctxt "icon label"
-#~ msgid "Details"
-#~ msgstr "Détails"
-
-#~ msgctxt "icon label"
-#~ msgid "Drag Handle"
-#~ msgstr "Poignée de glissement"
-
-#~ msgctxt "icon label"
-#~ msgid "Filter"
-#~ msgstr "Filtre"
-
-#~ msgctxt "icon label"
-#~ msgid "Flip Horizontal"
-#~ msgstr "Retournement horizontal"
-
-#~ msgctxt "icon label"
-#~ msgid "Flip Vertical"
-#~ msgstr "Retourner (vertical)"
-
-#~ msgctxt "icon label"
-#~ msgid "Footer"
-#~ msgstr "Pied de page"
-
-#~ msgctxt "icon label"
-#~ msgid "Format Bold"
-#~ msgstr "Format (gras)"
-
-#~ msgctxt "icon label"
-#~ msgid "Format Capitalize"
-#~ msgstr "Format en majuscules"
-
-#~ msgctxt "icon label"
-#~ msgid "Format Indent Rtl"
-#~ msgstr "Format d’indentation (droite à gauche)"
-
-#~ msgctxt "icon label"
-#~ msgid "Format Indent"
-#~ msgstr "Format d’indentation"
-
-#~ msgctxt "icon label"
-#~ msgid "Format Italic"
-#~ msgstr "Format italique"
-
-#~ msgctxt "icon label"
-#~ msgid "Format List Bullets Rtl"
-#~ msgstr "Format de liste (droite à gauche)"
-
-#~ msgctxt "icon label"
-#~ msgid "Format List Bullets"
-#~ msgstr "Format de liste"
-
-#~ msgctxt "icon label"
-#~ msgid "Format List Numbered Rtl"
-#~ msgstr "Format de liste numérotée (droite à gauche)"
-
-#~ msgctxt "icon label"
-#~ msgid "Format List Numbered"
-#~ msgstr "Format de liste numérotée"
-
-#~ msgctxt "icon label"
-#~ msgid "Format Lowercase"
-#~ msgstr "Format en minuscules"
-
-#~ msgctxt "icon label"
-#~ msgid "Format Ltr"
-#~ msgstr "Format (gauche à droite)"
-
-#~ msgctxt "icon label"
-#~ msgid "Format Outdent Rtl"
-#~ msgstr "Format de retrait d’indentation (droite à gauche)"
-
-#~ msgctxt "icon label"
-#~ msgid "Format Outdent"
-#~ msgstr "Format de retrait d’indentation"
-
-#~ msgctxt "icon label"
-#~ msgid "Format Rtl"
-#~ msgstr "Format (droite à gauche)"
-
-#~ msgctxt "icon label"
-#~ msgid "Format Strikethrough"
-#~ msgstr "Format « barré »"
-
-#~ msgctxt "icon label"
-#~ msgid "Format Underline"
-#~ msgstr "Format souligné"
-
-#~ msgctxt "icon label"
-#~ msgid "Format Uppercase"
-#~ msgstr "Format en majuscules"
-
-#~ msgctxt "icon label"
-#~ msgid "Fullscreen"
-#~ msgstr "Plein écran"
-
-#~ msgctxt "icon label"
-#~ msgid "Funnel"
-#~ msgstr "Entonnoir"
-
-#~ msgctxt "icon label"
-#~ msgid "Gift"
-#~ msgstr "Cadeau"
-
-#~ msgctxt "icon label"
-#~ msgid "Globe"
-#~ msgstr "Globe"
-
-#~ msgctxt "icon label"
-#~ msgid "Grid"
-#~ msgstr "Grille"
-
-#~ msgctxt "icon label"
-#~ msgid "Handle"
-#~ msgstr "Poignée"
-
-#~ msgctxt "icon label"
-#~ msgid "Header"
-#~ msgstr "Entête"
-
-#~ msgctxt "icon label"
-#~ msgid "Heading Level 1"
-#~ msgstr "Titre de niveau 1"
-
-#~ msgctxt "icon label"
-#~ msgid "Heading Level 2"
-#~ msgstr "Titre de niveau 2"
-
-#~ msgctxt "icon label"
-#~ msgid "Heading Level 3"
-#~ msgstr "Titre de niveau 3"
-
-#~ msgctxt "icon label"
-#~ msgid "Heading Level 4"
-#~ msgstr "Titre de niveau 4"
-
-#~ msgctxt "icon label"
-#~ msgid "Heading Level 5"
-#~ msgstr "Titre de niveau 5"
-
-#~ msgctxt "icon label"
-#~ msgid "Heading Level 6"
-#~ msgstr "Titre de niveau 6"
-
-#~ msgctxt "icon label"
-#~ msgid "Help Filled"
-#~ msgstr "Aide (remplie)"
-
-#~ msgctxt "icon label"
-#~ msgid "Home Button"
-#~ msgstr "Bouton d’accueil"
-
-#~ msgctxt "icon label"
-#~ msgid "Html"
-#~ msgstr "HTML"
-
-#~ msgctxt "icon label"
-#~ msgid "Inbox"
-#~ msgstr "Boîte de réception"
-
-#~ msgctxt "icon label"
-#~ msgid "Insert After"
-#~ msgstr "Insertion postérieure"
-
-#~ msgctxt "icon label"
-#~ msgid "Insert Before"
-#~ msgstr "Insertion antérieure"
-
-#~ msgctxt "icon label"
-#~ msgid "Institution"
-#~ msgstr "Institution"
-
-#~ msgctxt "icon label"
-#~ msgid "Justify Bottom"
-#~ msgstr "Justifier (bas)"
-
-#~ msgctxt "icon label"
-#~ msgid "Justify Center Vertical"
-#~ msgstr "Justifier (centre vertical)"
-
-#~ msgctxt "icon label"
-#~ msgid "Justify Center"
-#~ msgstr "Justifier (centre)"
-
-#~ msgctxt "icon label"
-#~ msgid "Justify Left"
-#~ msgstr "Justifier (gauche)"
-
-#~ msgctxt "icon label"
-#~ msgid "Justify Right"
-#~ msgstr "Justifier (droite)"
-
-#~ msgctxt "icon label"
-#~ msgid "Justify Space Between Vertical"
-#~ msgstr "Justifier (espacement vertical)"
-
-#~ msgctxt "icon label"
-#~ msgid "Justify Space Between"
-#~ msgstr "Justifier (espacement)"
-
-#~ msgctxt "icon label"
-#~ msgid "Justify Stretch Vertical"
-#~ msgstr "Justifier (étirement vertical)"
-
-#~ msgctxt "icon label"
-#~ msgid "Justify Stretch"
-#~ msgstr "Justifier (étirement)"
-
-#~ msgctxt "icon label"
-#~ msgid "Justify Top"
-#~ msgstr "Justifier (haut)"
-
-#~ msgctxt "icon label"
-#~ msgid "Keyboard Close"
-#~ msgstr "Clavier (fermer)"
-
-#~ msgctxt "icon label"
-#~ msgid "Keyboard Return"
-#~ msgstr "Touche de clavier (entrée)"
-
-#~ msgctxt "icon label"
-#~ msgid "Keyboard"
-#~ msgstr "Clavier"
-
-#~ msgctxt "icon label"
-#~ msgid "Layout"
-#~ msgstr "Mise en page"
-
-#~ msgctxt "icon label"
-#~ msgid "Level Up"
-#~ msgstr "Élever"
-
-#~ msgctxt "icon label"
-#~ msgid "Lifesaver"
-#~ msgstr "Bouée"
-
-#~ msgctxt "icon label"
-#~ msgid "Line Dashed"
-#~ msgstr "Ligne à tirets"
-
-#~ msgctxt "icon label"
-#~ msgid "Line Dotted"
-#~ msgstr "Ligne à points"
-
-#~ msgctxt "icon label"
-#~ msgid "Line Solid"
-#~ msgstr "Ligne solide"
-
-#~ msgctxt "icon label"
-#~ msgid "Link Off"
-#~ msgstr "Retrait du lien"
-
-#~ msgctxt "icon label"
-#~ msgid "Link"
-#~ msgstr "Lien"
-
-#~ msgctxt "icon label"
-#~ msgid "List Item"
-#~ msgstr "Élément de liste"
-
-#~ msgctxt "icon label"
-#~ msgid "List View"
-#~ msgstr "Vue liste"
-
-#~ msgctxt "icon label"
-#~ msgid "List"
-#~ msgstr "Liste"
-
-#~ msgctxt "icon label"
-#~ msgid "Lock Outline"
-#~ msgstr "Contour de la serrure"
-
-#~ msgctxt "icon label"
-#~ msgid "Lock Small"
-#~ msgstr "Verrouillage (petit)"
-
-#~ msgctxt "icon label"
-#~ msgid "Lock"
-#~ msgstr "Verrouiller"
-
-#~ msgctxt "icon label"
-#~ msgid "Login"
-#~ msgstr "Connexion"
-
-#~ msgctxt "icon label"
-#~ msgid "Loop"
-#~ msgstr "Boucle"
-
-#~ msgctxt "icon label"
-#~ msgid "Math"
-#~ msgstr "Math"
-
-#~ msgctxt "icon label"
-#~ msgid "Media And Text"
-#~ msgstr "Média & texte"
-
-#~ msgctxt "icon label"
-#~ msgid "Media"
-#~ msgstr "Média"
-
-#~ msgctxt "icon label"
-#~ msgid "Megaphone"
-#~ msgstr "Mégaphone"
-
-#~ msgctxt "icon label"
-#~ msgid "More"
-#~ msgstr "Lire la suite"
-
-#~ msgctxt "icon label"
-#~ msgid "Move To"
-#~ msgstr "Déplacer vers"
-
-#~ msgctxt "icon label"
-#~ msgid "Navigation"
-#~ msgstr "Navigation"
-
-#~ msgctxt "icon label"
-#~ msgid "Not Allowed"
-#~ msgstr "Proscrit"
-
-#~ msgctxt "icon label"
-#~ msgid "Not Found"
-#~ msgstr "Introuvable"
-
-#~ msgctxt "icon label"
-#~ msgid "Offline"
-#~ msgstr "Hors ligne"
-
-#~ msgctxt "icon label"
-#~ msgid "Overlay Text"
-#~ msgstr "Texte de superposition"
-
-#~ msgctxt "icon label"
-#~ msgid "Page Break"
-#~ msgstr "Saut de page"
-
-#~ msgctxt "icon label"
-#~ msgid "Page"
-#~ msgstr "Page"
-
-#~ msgctxt "icon label"
-#~ msgid "Pages"
-#~ msgstr "Pages"
-
-#~ msgctxt "icon label"
-#~ msgid "Percent"
-#~ msgstr "Pourcent"
-
-#~ msgctxt "icon label"
-#~ msgid "Pin Small"
-#~ msgstr "Épingle (petite)"
-
-#~ msgctxt "icon label"
-#~ msgid "Pin"
-#~ msgstr "Épingle"
-
-#~ msgctxt "icon label"
-#~ msgid "Plugins"
-#~ msgstr "Extensions"
-
-#~ msgctxt "icon label"
-#~ msgid "Plus Circle Filled"
-#~ msgstr "Plus encerclé (rempli)"
-
-#~ msgctxt "icon label"
-#~ msgid "Position Center"
-#~ msgstr "Position au centre"
-
-#~ msgctxt "icon label"
-#~ msgid "Position Left"
-#~ msgstr "Position à gauche"
-
-#~ msgctxt "icon label"
-#~ msgid "Position Right"
-#~ msgstr "Position à droite"
-
-#~ msgctxt "icon label"
-#~ msgid "Post Author"
-#~ msgstr "Auteur·rice"
-
-#~ msgctxt "icon label"
-#~ msgid "Post Categories"
-#~ msgstr "Catégories de publication"
-
-#~ msgctxt "icon label"
-#~ msgid "Post Comments Count"
-#~ msgstr "Total des commentaires"
-
-#~ msgctxt "icon label"
-#~ msgid "Post Comments Form"
-#~ msgstr "Formulaire de commentaires"
-
-#~ msgctxt "icon label"
-#~ msgid "Post Comments"
-#~ msgstr "Commentaires"
-
-#~ msgctxt "icon label"
-#~ msgid "Post Content"
-#~ msgstr "Contenu de publication"
-
-#~ msgctxt "icon label"
-#~ msgid "Post Date"
-#~ msgstr "Date de publication"
-
-#~ msgctxt "icon label"
-#~ msgid "Post Excerpt"
-#~ msgstr "Extrait"
-
-#~ msgctxt "icon label"
-#~ msgid "Post Featured Image"
-#~ msgstr "Image mise en avant"
-
-#~ msgctxt "icon label"
-#~ msgid "Post List"
-#~ msgstr "Liste des articles"
-
-#~ msgctxt "icon label"
-#~ msgid "Post Terms"
-#~ msgstr "Termes de publication"
-
-#~ msgctxt "icon label"
-#~ msgid "Post"
-#~ msgstr "Article"
-
-#~ msgctxt "icon label"
-#~ msgid "Preformatted"
-#~ msgstr "Préformaté"
-
-#~ msgctxt "icon label"
-#~ msgid "Pull Left"
-#~ msgstr "Tirer à gauche"
-
-#~ msgctxt "icon label"
-#~ msgid "Pull Right"
-#~ msgstr "Tirer à droite"
-
-#~ msgctxt "icon label"
-#~ msgid "Pullquote"
-#~ msgstr "Citation en exergue"
-
-#~ msgctxt "icon label"
-#~ msgid "Query Pagination Next"
-#~ msgstr "Suivant (Pagination de requête)"
-
-#~ msgctxt "icon label"
-#~ msgid "Query Pagination Numbers"
-#~ msgstr "Numérique ((Pagination de requête)"
-
-#~ msgctxt "icon label"
-#~ msgid "Query Pagination Previous"
-#~ msgstr "Précédent (pagination de requête)"
-
-#~ msgctxt "icon label"
-#~ msgid "Query Pagination"
-#~ msgstr "Pagination de requête"
-
-#~ msgctxt "icon label"
-#~ msgid "Redo"
-#~ msgstr "Répéter"
-
-#~ msgctxt "icon label"
-#~ msgid "Remove Bug"
-#~ msgstr "Traiter l’anomalie"
-
-#~ msgctxt "icon label"
-#~ msgid "Remove Submenu"
-#~ msgstr "Retirer le sous-menu"
-
-#~ msgctxt "icon label"
-#~ msgid "Replace"
-#~ msgstr "Remplacer"
-
-#~ msgctxt "icon label"
-#~ msgid "Reset"
-#~ msgstr "Réinitialiser"
-
-#~ msgctxt "icon label"
-#~ msgid "Resize Corner N E"
-#~ msgstr "Redimensionner (coin nord est)"
-
-#~ msgctxt "icon label"
-#~ msgid "Reusable Block"
-#~ msgstr "Bloc réutilisable"
-
-#~ msgctxt "icon label"
-#~ msgid "Rotate Left"
-#~ msgstr "Pivoter à gauche"
-
-#~ msgctxt "icon label"
-#~ msgid "Rotate Right"
-#~ msgstr "Rotation à droite"
-
-#~ msgctxt "icon label"
-#~ msgid "Row"
-#~ msgstr "Rangée"
-
-#~ msgctxt "icon label"
-#~ msgid "Rss"
-#~ msgstr "RSS"
-
-#~ msgctxt "icon label"
-#~ msgid "Seen"
-#~ msgstr "Vu"
-
-#~ msgctxt "icon label"
-#~ msgid "Send"
-#~ msgstr "Envoyer"
-
-#~ msgctxt "icon label"
-#~ msgid "Separator"
-#~ msgstr "Séparateur"
-
-#~ msgctxt "icon label"
-#~ msgid "Shipping"
-#~ msgstr "Transport"
-
-#~ msgctxt "icon label"
-#~ msgid "Shortcode"
-#~ msgstr "Code court "
-
-#~ msgctxt "icon label"
-#~ msgid "Sidebar"
-#~ msgstr "Barre latérale"
-
-#~ msgctxt "icon label"
-#~ msgid "Sides All"
-#~ msgstr "Côtés (tous)"
-
-#~ msgctxt "icon label"
-#~ msgid "Sides Axial"
-#~ msgstr "Cotés (axes)"
-
-#~ msgctxt "icon label"
-#~ msgid "Sides Bottom"
-#~ msgstr "Cotés (bas)"
-
-#~ msgctxt "icon label"
-#~ msgid "Sides Horizontal"
-#~ msgstr "Côtés (horizontal)"
-
-#~ msgctxt "icon label"
-#~ msgid "Sides Left"
-#~ msgstr "Côtés (gauche)"
-
-#~ msgctxt "icon label"
-#~ msgid "Sides Right"
-#~ msgstr "Côtés (droit)"
-
-#~ msgctxt "icon label"
-#~ msgid "Sides Top"
-#~ msgstr "Cotés (haut)"
-
-#~ msgctxt "icon label"
-#~ msgid "Sides Vertical"
-#~ msgstr "Côtés (vertical)"
-
-#~ msgctxt "icon label"
-#~ msgid "Site Logo"
-#~ msgstr "Logo du site"
-
-#~ msgctxt "icon label"
-#~ msgid "Square"
-#~ msgstr "Carré"
-
-#~ msgctxt "icon label"
-#~ msgid "Stack"
-#~ msgstr "Pile"
-
-#~ msgctxt "icon label"
-#~ msgid "Stretch Full Width"
-#~ msgstr "Étirer (toute la largeur)"
-
-#~ msgctxt "icon label"
-#~ msgid "Stretch Wide"
-#~ msgstr "Étirer largement"
-
-#~ msgctxt "icon label"
-#~ msgid "Subscript"
-#~ msgstr "Indice inférieur"
-
-#~ msgctxt "icon label"
-#~ msgid "Superscript"
-#~ msgstr "Indice supérieur"
-
-#~ msgctxt "icon label"
-#~ msgid "Swatch"
-#~ msgstr "Échantillon"
-
-#~ msgctxt "icon label"
-#~ msgid "Table Column After"
-#~ msgstr "Table (colonne suivante)"
-
-#~ msgctxt "icon label"
-#~ msgid "Table Column Before"
-#~ msgstr "Table (colonne précédente)"
-
-#~ msgctxt "icon label"
-#~ msgid "Table Column Delete"
-#~ msgstr "Table (supprimer la colonne)"
-
-#~ msgctxt "icon label"
-#~ msgid "Table Of Contents"
-#~ msgstr "Table des matières"
-
-#~ msgctxt "icon label"
-#~ msgid "Table Row After"
-#~ msgstr "Table (rangée suivante)"
-
-#~ msgctxt "icon label"
-#~ msgid "Table Row Before"
-#~ msgstr "Table (rangée précédente)"
-
-#~ msgctxt "icon label"
-#~ msgid "Table Row Delete"
-#~ msgstr "Table (supprimer la rangée)"
-
-#~ msgctxt "icon label"
-#~ msgid "Term Count"
-#~ msgstr "Nombre de termes"
-
-#~ msgctxt "icon label"
-#~ msgid "Text Color"
-#~ msgstr "Couleur du texte"
-
-#~ msgctxt "icon label"
-#~ msgid "Text Horizontal"
-#~ msgstr "Texte (horizontal)"
-
-#~ msgctxt "icon label"
-#~ msgid "Text Vertical"
-#~ msgstr "Texte (vertical)"
-
-#~ msgctxt "icon label"
-#~ msgid "Thumbs Down"
-#~ msgstr "Miniature"
-
-#~ msgctxt "icon label"
-#~ msgid "Thumbs Up"
-#~ msgstr "Pouce levé"
-
-#~ msgctxt "icon label"
-#~ msgid "Time To Read"
-#~ msgstr "Temps de lecture"
-
-#~ msgctxt "icon label"
-#~ msgid "Title"
-#~ msgstr "Titre"
-
-#~ msgctxt "icon label"
-#~ msgid "Tool"
-#~ msgstr "Outil"
-
-#~ msgctxt "icon label"
-#~ msgid "Trending Down"
-#~ msgstr "Tendance baissière"
-
-#~ msgctxt "icon label"
-#~ msgid "Trending Up"
-#~ msgstr "Tendance haussière"
-
-#~ msgctxt "icon label"
-#~ msgid "Typography"
-#~ msgstr "Typographie"
-
-#~ msgctxt "icon label"
-#~ msgid "Undo"
-#~ msgstr "Défaire"
-
-#~ msgctxt "icon label"
-#~ msgid "Ungroup"
-#~ msgstr "Dégrouper"
-
-#~ msgctxt "icon label"
-#~ msgid "Unlock"
-#~ msgstr "Déverrouiller"
-
-#~ msgctxt "icon label"
-#~ msgid "Unseen"
-#~ msgstr "Invisible"
-
-#~ msgctxt "icon label"
-#~ msgid "Update"
-#~ msgstr "Mise à jour"
-
-#~ msgctxt "icon label"
-#~ msgid "Video"
-#~ msgstr "Vidéo"
-
-#~ msgctxt "icon label"
-#~ msgid "Widget"
-#~ msgstr "Widget"
-
-#~ msgctxt "icon label"
-#~ msgid "Word Count"
-#~ msgstr "Décompte de mot"
-
-#~ msgid "Please provide the repository’s asset digest."
-#~ msgstr "Merci de fournir le hachage de la ressource du dépôt."
-
-#~ msgid "Invalid digest format. Expected sha256:..."
-#~ msgstr "Format de hachage invalide. Celui attendu est SHA256 : …"
-
-#~ msgid "The downloaded file digest does not match. Installation aborted."
-#~ msgstr ""
-#~ "Le hachage u fichier téléchargé ne correspond pas. L’installation a été "
-#~ "interrompue."
-
-#~ msgid ""
-#~ "This image cannot be displayed in a web browser. For best results convert "
-#~ "it to JPEG before uploading."
-#~ msgstr ""
-#~ "Cette image ne peut pas être affichée dans un navigateur. Pour un "
-#~ "meilleur résultat, convertissez-la en JPEG avant de la charger."
-
-#~ msgid "Unable to set inline script data."
-#~ msgstr "Impossible de définir les données du script en ligne."
-
-#~ msgid ""
-#~ "An unexpected error occurred. Something may be wrong with this "
-#~ "server&#8217;s configuration."
-#~ msgstr ""
-#~ "Une erreur imprévue s’est produite. Il pourrait y avoir un problème avec "
-#~ "la configuration de ce serveur."
-
-#~ msgid ""
-#~ "(Retraceur could not establish a secure connection to Theme updater. "
-#~ "Please contact your server administrator.)"
-#~ msgstr ""
-#~ "(Retraceur n’a pas pu établir de connexion sécurisée vers l’outil de mise "
-#~ "à jour des thèmes. Merci de contacter l’administrateur·rice de votre "
-#~ "serveur.)"
