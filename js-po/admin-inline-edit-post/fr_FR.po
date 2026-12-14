@@ -1,22 +1,22 @@
-# Translation of Retraceur - 4.0.x - wp-admin/js/inline-edit-post.js in French (France)
+# Translation of Retraceur - 5.0.x - wp-admin/js/inline-edit-post.js in French (France)
 # This file is distributed under the GPL-2.0+ license.
 msgid ""
 msgstr ""
-"Project-Id-Version: Retraceur 4.0.0\n"
+"Project-Id-Version: Retraceur 5.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/retraceur/coeur/issues\n"
-"POT-Creation-Date: 2026-07-16T08:39:45+00:00\n"
-"PO-Revision-Date: 2026-07-17 18:28+0200\n"
+"POT-Creation-Date: 2026-12-13T01:27:34+00:00\n"
+"PO-Revision-Date: 2026-12-14 20:49+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: fr_FR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: wp-admin/js/inline-edit-post.js:218
 msgid "(no title)"
-msgstr "(sans titre) "
+msgstr "Titre non défini"
 
 #. translators: %s: Post title.
 #: wp-admin/js/inline-edit-post.js:221
@@ -38,15 +38,15 @@ msgstr ""
 "Tous les éléments sélectionnés ont été retirés. Sélectionner de nouveaux "
 "éléments pour utiliser ces actions de masse."
 
-#: wp-admin/js/inline-edit-post.js:408
+#: wp-admin/js/inline-edit-post.js:413
 msgctxt "tag delimiter"
 msgid ","
 msgstr ","
 
-#: wp-admin/js/inline-edit-post.js:521
+#: wp-admin/js/inline-edit-post.js:526
 msgid "Changes saved."
 msgstr "Changements sauvegardés."
 
-#: wp-admin/js/inline-edit-post.js:531 wp-admin/js/inline-edit-post.js:532
+#: wp-admin/js/inline-edit-post.js:536 wp-admin/js/inline-edit-post.js:537
 msgid "Error while saving the changes."
 msgstr "Une erreur est apparue lors de la sauvegarde des modifications."
