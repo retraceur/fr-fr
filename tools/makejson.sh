@@ -62,7 +62,6 @@ wp i18n make-json js-po/dist-format-library ./ --no-purge
 wp i18n make-json js-po/dist-keycodes ./ --no-purge
 wp i18n make-json js-po/dist-list-reusable-blocks ./ --no-purge
 wp i18n make-json js-po/dist-media-utils ./ --no-purge
-wp i18n make-json js-po/dist-nux ./ --no-purge
 wp i18n make-json js-po/dist-patterns ./ --no-purge
 wp i18n make-json js-po/dist-preferences ./ --no-purge
 wp i18n make-json js-po/dist-reusable-blocks ./ --no-purge
