@@ -2,10 +2,10 @@
 # This file is distributed under the GPL-2.0+ license.
 msgid ""
 msgstr ""
-"Project-Id-Version: Retraceur 4.0.0\n"
+"Project-Id-Version: Retraceur 5.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/retraceur/coeur/issues\n"
-"POT-Creation-Date: 2026-07-16T08:40:37+00:00\n"
-"PO-Revision-Date: 2026-07-18 22:07+0200\n"
+"POT-Creation-Date: 2026-12-13T01:28:28+00:00\n"
+"PO-Revision-Date: 2026-12-15 02:18+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: fr_FR\n"
@@ -13,57 +13,41 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
-#: wp-includes/js/dist/edit-site.js:575
+#: wp-includes/js/dist/edit-site.js:745
 msgid "Template"
 msgstr "Gabarit"
 
-#: wp-includes/js/dist/edit-site.js:576
+#: wp-includes/js/dist/edit-site.js:746
 msgid "Template part"
 msgstr "Portion de gabarit"
 
-#: wp-includes/js/dist/edit-site.js:577
+#: wp-includes/js/dist/edit-site.js:747
 msgid "Pattern"
 msgstr "Composition"
 
-#: wp-includes/js/dist/edit-site.js:578 wp-includes/js/dist/edit-site.js:5961
-#: wp-includes/js/dist/edit-site.js:20672
-#: wp-includes/js/dist/edit-site.js:22873
+#: wp-includes/js/dist/edit-site.js:748 wp-includes/js/dist/edit-site.js:14759
+#: wp-includes/js/dist/edit-site.js:15335
+#: wp-includes/js/dist/edit-site.js:33693
 msgid "Navigation"
 msgstr "Navigation"
 
-#: wp-includes/js/dist/edit-site.js:1939
-msgid "Site Icon"
-msgstr "Icône de site"
-
-#: wp-includes/js/dist/edit-site.js:2058 wp-includes/js/dist/edit-site.js:2150
-#: wp-includes/js/dist/edit-site.js:6343
-msgid "Go to the Dashboard"
-msgstr "Aller au tableau de bord"
-
-#. translators: accessibility text
-#: wp-includes/js/dist/edit-site.js:2083
-msgid "(opens in a new tab)"
-msgstr "(s’ouvre dans un nouvel onglet)"
-
-#: wp-includes/js/dist/edit-site.js:2101 wp-includes/js/dist/edit-site.js:2207
-msgid "Open command palette"
-msgstr "Ouvrir la palette de commandes"
-
-#: wp-includes/js/dist/edit-site.js:2150
+#: wp-includes/js/dist/edit-site.js:10976
 msgid "Go to Site Editor"
 msgstr "Aller à l’éditeur de site"
 
-#: wp-includes/js/dist/edit-site.js:2190
-msgid "View site (opens in a new tab)"
-msgstr "Afficher le site (s’ouvre dans un nouvel onglet)"
+#: wp-includes/js/dist/edit-site.js:10976
+#: wp-includes/js/dist/edit-site.js:15177
+msgid "Go to the Dashboard"
+msgstr "Aller au tableau de bord"
 
-#: wp-includes/js/dist/edit-site.js:2430 wp-includes/js/dist/edit-site.js:2441
+#: wp-includes/js/dist/edit-site.js:11222
+#: wp-includes/js/dist/edit-site.js:11237
 msgid "Drag to resize"
 msgstr "Glisser pour redimensionner"
 
-#: wp-includes/js/dist/edit-site.js:2454
+#: wp-includes/js/dist/edit-site.js:11239
 msgid ""
 "Use left and right arrow keys to resize the canvas. Hold shift to resize in "
 "larger increments."
@@ -72,338 +56,181 @@ msgstr ""
 "redimensionner le canevas. Maintenir la touche shift pressée pour "
 "redimensionner dans de plus fortes proportions."
 
-#: wp-includes/js/dist/edit-site.js:2499
+#: wp-includes/js/dist/edit-site.js:11284
 msgid "Save your changes."
 msgstr "Enregistrer vos modifications."
 
 #. translators: %s: The name of theme to be activated.
-#: wp-includes/js/dist/edit-site.js:5626
+#: wp-includes/js/dist/edit-site.js:14417
 msgid "Activating %s"
 msgstr "Activation de %s"
 
-#: wp-includes/js/dist/edit-site.js:5630 wp-includes/js/dist/edit-site.js:5648
+#: wp-includes/js/dist/edit-site.js:14421
+#: wp-includes/js/dist/edit-site.js:14439
 msgid "Saved"
 msgstr "Enregistré"
 
 #. translators: %s: The name of theme to be activated.
-#: wp-includes/js/dist/edit-site.js:5634
+#: wp-includes/js/dist/edit-site.js:14425
 msgid "Activate %s & Save"
 msgstr "Activer %s et enregistrer"
 
 #. translators: %s: The name of theme to be activated.
-#: wp-includes/js/dist/edit-site.js:5640
+#: wp-includes/js/dist/edit-site.js:14431
 msgid "Activate %s"
 msgstr "Activer %s"
 
-#: wp-includes/js/dist/edit-site.js:5645
+#: wp-includes/js/dist/edit-site.js:14436
 msgid "Saving"
 msgstr "Enregistrement en cours"
 
 #. translators: %d: number of unsaved changes (number).
-#: wp-includes/js/dist/edit-site.js:5653
+#: wp-includes/js/dist/edit-site.js:14444
 msgid "Review %d change…"
 msgid_plural "Review %d changes…"
 msgstr[0] "Revoir %d modification…"
 msgstr[1] "Revoir %d modifications…"
 
-#: wp-includes/js/dist/edit-site.js:5661 wp-includes/js/dist/edit-site.js:22134
+#: wp-includes/js/dist/edit-site.js:14452
+#: wp-includes/js/dist/edit-site.js:32944
 msgid "Save"
 msgstr "Sauvegarder"
 
-#: wp-includes/js/dist/edit-site.js:5772
+#: wp-includes/js/dist/edit-site.js:14563
 msgid "Activate & Save"
 msgstr "Activer et sauvegarder"
 
-#: wp-includes/js/dist/edit-site.js:5773
+#: wp-includes/js/dist/edit-site.js:14564
 msgid "Theme activated and site updated."
 msgstr "Thème activé et site mis à jour."
 
-#: wp-includes/js/dist/edit-site.js:5775 wp-includes/js/dist/edit-site.js:24352
+#: wp-includes/js/dist/edit-site.js:14566
+#: wp-includes/js/dist/edit-site.js:35200
 msgid "Activate"
 msgstr "Activer"
 
-#: wp-includes/js/dist/edit-site.js:5776
+#: wp-includes/js/dist/edit-site.js:14567
 msgid "Theme activated."
 msgstr "Thème activé."
 
 #. translators: 1: The name of active theme, 2: The name of theme to be activated.
-#: wp-includes/js/dist/edit-site.js:5785
+#: wp-includes/js/dist/edit-site.js:14576
 msgid "Saving your changes will change your active theme from %1$s to %2$s."
 msgstr "Sauvegarder vos modifications changera le thème actif de %1$s à %2$s."
 
-#: wp-includes/js/dist/edit-site.js:5864
+#: wp-includes/js/dist/edit-site.js:14654
 msgid "Review changes"
 msgstr "Revoir les modifications"
 
-#: wp-includes/js/dist/edit-site.js:5878
+#: wp-includes/js/dist/edit-site.js:14668
 msgid "Save panel"
 msgstr "Panneau d’enregistrement"
 
-#: wp-includes/js/dist/edit-site.js:5896
+#: wp-includes/js/dist/edit-site.js:14686
 msgid "Open save panel"
 msgstr "Ouvrir le panneau d’enregistrement"
 
 #. translators: %s: plugin name
-#: wp-includes/js/dist/edit-site.js:6077
+#: wp-includes/js/dist/edit-site.js:14901
 msgid "The \"%s\" plugin has encountered an error and cannot be rendered."
 msgstr ""
 "L’extension « %s » a rencontré une erreur et le contenu de ce bloc ne peut "
 "être généré."
 
-#: wp-includes/js/dist/edit-site.js:6117
+#: wp-includes/js/dist/edit-site.js:14951
 msgid "Learn about styles"
 msgstr "En savoir plus sur les styles"
 
-#: wp-includes/js/dist/edit-site.js:6150
+#: wp-includes/js/dist/edit-site.js:14984
 msgid "Reset styles"
 msgstr "Réinitialiser les styles"
 
-#: wp-includes/js/dist/edit-site.js:6183
+#: wp-includes/js/dist/edit-site.js:15017
 msgid "Open style revisions"
 msgstr "Ouvrir les révisions de style"
 
-#: wp-includes/js/dist/edit-site.js:6335 wp-includes/js/dist/edit-site.js:25808
-#: wp-includes/js/dist/edit-site.js:25835
-#: wp-includes/js/dist/edit-site.js:25965
-#: wp-includes/js/dist/edit-site.js:27678
-#: wp-includes/js/dist/edit-site.js:27705
-#: wp-includes/js/dist/edit-site.js:27777
+#: wp-includes/js/dist/edit-site.js:15169
+#: wp-includes/js/dist/edit-site.js:36593
+#: wp-includes/js/dist/edit-site.js:36620
+#: wp-includes/js/dist/edit-site.js:36691
+#: wp-includes/js/dist/edit-site.js:38408
+#: wp-includes/js/dist/edit-site.js:38435
+#: wp-includes/js/dist/edit-site.js:38506
 msgid "Back"
 msgstr "Retour"
 
 #. translators: 1: theme name. 2: title
-#: wp-includes/js/dist/edit-site.js:6356
+#: wp-includes/js/dist/edit-site.js:15189
 msgid "Previewing %1$s: %2$s"
 msgstr "Aperçu de %1$s: %2$s"
 
-#: wp-includes/js/dist/edit-site.js:8904 wp-includes/js/dist/edit-site.js:8922
-#: wp-includes/js/dist/edit-site.js:20232
-msgid "Default"
-msgstr "Défaut"
+#: wp-includes/js/dist/edit-site.js:15302
+#: wp-includes/js/dist/edit-site.js:20584
+msgctxt "site identity"
+msgid "Identity"
+msgstr "Identité"
 
-#: wp-includes/js/dist/edit-site.js:9106
-msgctxt "Uppercase letter A"
-msgid "A"
-msgstr "A"
+#: wp-includes/js/dist/edit-site.js:15313
+#: wp-includes/js/dist/edit-site.js:32805
+#: wp-includes/js/dist/edit-site.js:39782
+msgid "Styles"
+msgstr "Styles"
 
-#: wp-includes/js/dist/edit-site.js:9107
-msgctxt "Lowercase letter A"
-msgid "a"
-msgstr "A"
+#: wp-includes/js/dist/edit-site.js:15324
+#: wp-includes/js/dist/edit-site.js:39699
+#: wp-includes/js/dist/edit-site.js:39750
+msgid "Pages"
+msgstr "Pages"
 
-#. translators: %d: number of results.
-#: wp-includes/js/dist/edit-site.js:9517
-msgid "%d result found."
-msgid_plural "%d results found."
-msgstr[0] "%d résultat trouvé."
-msgstr[1] "%d résultat trouvés."
+#: wp-includes/js/dist/edit-site.js:15345
+#: wp-includes/js/dist/edit-site.js:34729
+msgid "Patterns"
+msgstr "Compositions"
 
-#: wp-includes/js/dist/edit-site.js:9528
-msgid "No blocks found."
-msgstr "Aucun bloc trouvé."
+#: wp-includes/js/dist/edit-site.js:15356
+#: wp-includes/js/dist/edit-site.js:35786
+#: wp-includes/js/dist/edit-site.js:37484
+#: wp-includes/js/dist/edit-site.js:38953
+msgid "Templates"
+msgstr "Gabarits"
 
-#. translators: 1: variation title. 2: variation description.
-#: wp-includes/js/dist/edit-site.js:9686
-msgctxt "variation label"
-msgid "%1$s (%2$s)"
-msgstr "%1$s (%2$s)"
-
-#: wp-includes/js/dist/edit-site.js:9783
-msgctxt "font weight"
-msgid "Thin"
-msgstr "Mince"
-
-#: wp-includes/js/dist/edit-site.js:9784
-msgctxt "font weight"
-msgid "Extra-light"
-msgstr "Très léger"
-
-#: wp-includes/js/dist/edit-site.js:9785
-msgctxt "font weight"
-msgid "Light"
-msgstr "Léger"
-
-#: wp-includes/js/dist/edit-site.js:9786
-msgctxt "font weight"
-msgid "Normal"
-msgstr "Normale"
-
-#: wp-includes/js/dist/edit-site.js:9787
-msgctxt "font weight"
-msgid "Medium"
-msgstr "Moyen"
-
-#: wp-includes/js/dist/edit-site.js:9788
-msgctxt "font weight"
-msgid "Semi-bold"
-msgstr "Semi gras"
-
-#: wp-includes/js/dist/edit-site.js:9789
-msgctxt "font weight"
-msgid "Bold"
-msgstr "Gras"
-
-#: wp-includes/js/dist/edit-site.js:9790
-msgctxt "font weight"
-msgid "Extra-bold"
-msgstr "Extra gras"
-
-#: wp-includes/js/dist/edit-site.js:9791
-msgctxt "font weight"
-msgid "Black"
-msgstr "Noir"
-
-#: wp-includes/js/dist/edit-site.js:9794
-msgctxt "font style"
-msgid "Normal"
-msgstr "Normale"
-
-#: wp-includes/js/dist/edit-site.js:9795
-msgctxt "font style"
-msgid "Italic"
-msgstr "Italique"
-
-#: wp-includes/js/dist/edit-site.js:9863
-msgctxt "font categories"
-msgid "All"
-msgstr "Toutes"
-
-#: wp-includes/js/dist/edit-site.js:19915
-msgctxt "Font library"
-msgid "Library"
-msgstr "Librairie"
-
-#: wp-includes/js/dist/edit-site.js:19919
-msgctxt "noun"
-msgid "Upload"
-msgstr "Chargement"
-
-#: wp-includes/js/dist/edit-site.js:19956
-msgid "Manage the fonts used on the site."
-msgstr "Gérer les polices utilisées sur ce site."
-
-#: wp-includes/js/dist/edit-site.js:19957
-msgid "Text"
-msgstr "Texte"
-
-#: wp-includes/js/dist/edit-site.js:19960
-msgid "Manage the fonts and typography used on the links."
-msgstr "Gérer les polices et la typographie utilisées sur ce site."
-
-#: wp-includes/js/dist/edit-site.js:19961
-msgid "Links"
-msgstr "Liens"
-
-#: wp-includes/js/dist/edit-site.js:19964
-msgid "Manage the fonts and typography used on headings."
-msgstr "Gérer les polices et la typographie utilisées dans les titres."
-
-#: wp-includes/js/dist/edit-site.js:19965
-msgid "Headings"
-msgstr "Titres"
-
-#: wp-includes/js/dist/edit-site.js:19968
-msgid "Manage the fonts and typography used on captions."
-msgstr "Gérer les polices et la typographie utilisées dans les légendes."
-
-#: wp-includes/js/dist/edit-site.js:19969
-msgid "Captions"
-msgstr "Légendes"
-
-#: wp-includes/js/dist/edit-site.js:19972
-msgid "Manage the fonts and typography used on buttons."
-msgstr "Gérer les polices et la typographie utilisées dans les boutons."
-
-#: wp-includes/js/dist/edit-site.js:19973
-msgid "Buttons"
-msgstr "Boutons"
-
-#: wp-includes/js/dist/edit-site.js:20161
-#: wp-includes/js/dist/edit-site.js:22093
-#: wp-includes/js/dist/edit-site.js:22197
-#: wp-includes/js/dist/edit-site.js:24177
-msgid "Rename"
-msgstr "Renommer"
-
-#: wp-includes/js/dist/edit-site.js:20165
-#: wp-includes/js/dist/edit-site.js:22157
-#: wp-includes/js/dist/edit-site.js:22229
-#: wp-includes/js/dist/edit-site.js:24264
-#: wp-includes/js/dist/edit-site.js:24271
-msgid "Delete"
-msgstr "Supprimer"
-
-#: wp-includes/js/dist/edit-site.js:20171
-msgid "Reset"
-msgstr "Réinitialiser"
-
-#. translators: %d: Number of Styles revisions.
-#: wp-includes/js/dist/edit-site.js:20583
-msgid "%d Revision"
-msgid_plural "%d Revisions"
-msgstr[0] "%d révision"
-msgstr[1] "%d révisions"
-
-#: wp-includes/js/dist/edit-site.js:20633
-#: wp-includes/js/dist/edit-site.js:20739
-msgid "Design"
-msgstr "Conception"
-
-#: wp-includes/js/dist/edit-site.js:20635
-#: wp-includes/js/dist/edit-site.js:20727
+#: wp-includes/js/dist/edit-site.js:15370
+#: wp-includes/js/dist/edit-site.js:19588
+#: wp-includes/js/dist/edit-site.js:32706
 msgid "Customize the appearance of your website using the block editor."
 msgstr ""
 "Personnaliser l’apparence de votre site Web en utilisant l’éditeur de blocs."
 
-#: wp-includes/js/dist/edit-site.js:20662
-#: wp-includes/js/dist/edit-site.js:20703
-#: wp-includes/js/dist/edit-site.js:21990
-#: wp-includes/js/dist/edit-site.js:29322
-msgid "Styles"
-msgstr "Styles"
-
-#: wp-includes/js/dist/edit-site.js:20682
-#: wp-includes/js/dist/edit-site.js:29229
-#: wp-includes/js/dist/edit-site.js:29272
-msgid "Pages"
-msgstr "Pages"
-
-#: wp-includes/js/dist/edit-site.js:20692
-#: wp-includes/js/dist/edit-site.js:25004
-#: wp-includes/js/dist/edit-site.js:26757
-#: wp-includes/js/dist/edit-site.js:28234
-msgid "Templates"
-msgstr "Gabarits"
-
-#: wp-includes/js/dist/edit-site.js:20713
-#: wp-includes/js/dist/edit-site.js:23570
-msgid "Patterns"
-msgstr "Compositions"
-
-#: wp-includes/js/dist/edit-site.js:20731
+#: wp-includes/js/dist/edit-site.js:15374
 msgid "Explore block styles and patterns to refine your site."
 msgstr ""
 "Explorer les styles de bloc et les compositions pour affiner la présentation "
 "de votre site."
 
-#: wp-includes/js/dist/edit-site.js:20756
+#: wp-includes/js/dist/edit-site.js:15382
+#: wp-includes/js/dist/edit-site.js:19587
+#: wp-includes/js/dist/edit-site.js:32704
+msgid "Design"
+msgstr "Conception"
+
+#: wp-includes/js/dist/edit-site.js:15399
 msgid "The theme you are currently using does not support this screen."
 msgstr ""
 "Le thème que vous utilisez actuellement ne prend pas en charge cet écran."
 
-#: wp-includes/js/dist/edit-site.js:20819
+#: wp-includes/js/dist/edit-site.js:15463
 msgid "Welcome to the site editor"
 msgstr "Bienvenue dans l’éditeur de site"
 
-#: wp-includes/js/dist/edit-site.js:20820
+#: wp-includes/js/dist/edit-site.js:15464
 msgid "Get started"
 msgstr "Premiers pas"
 
-#: wp-includes/js/dist/edit-site.js:20832
+#: wp-includes/js/dist/edit-site.js:15476
 msgid "Edit your site"
 msgstr "Modifier votre site"
 
-#: wp-includes/js/dist/edit-site.js:20833
+#: wp-includes/js/dist/edit-site.js:15477
 msgid ""
 "Design everything on your site — from the header right down to the footer — "
 "using blocks."
@@ -411,7 +238,7 @@ msgstr ""
 "Concevez tout sur votre site — de l’entête jusqu’à son pied de page — en "
 "utilisant des blocs."
 
-#: wp-includes/js/dist/edit-site.js:20837
+#: wp-includes/js/dist/edit-site.js:15481
 msgid ""
 "Click <StylesIconImage /> to start designing your blocks, and choose your "
 "typography, layout, and colors."
@@ -419,22 +246,22 @@ msgstr ""
 "Cliquer sur <StylesIconImage /> pour commencer à concevoir vos blocs, et "
 "sélectionner votre typographie, la mise en page et les couleurs."
 
-#: wp-includes/js/dist/edit-site.js:20844
+#: wp-includes/js/dist/edit-site.js:15488
 msgid "styles"
 msgstr "styles"
 
-#: wp-includes/js/dist/edit-site.js:20879
+#: wp-includes/js/dist/edit-site.js:15523
 msgid "Editing a page"
 msgstr "Modification d’un page"
 
-#: wp-includes/js/dist/edit-site.js:20885
-#: wp-includes/js/dist/edit-site.js:20936
+#: wp-includes/js/dist/edit-site.js:15529
+#: wp-includes/js/dist/edit-site.js:15580
 msgid "Continue"
 msgstr "Continuer"
 
-#: wp-includes/js/dist/edit-site.js:20898
+#: wp-includes/js/dist/edit-site.js:15542
 msgid ""
-"It’s now possible to edit page content in the site editor. To customise "
+"It’s now possible to edit page content in the site editor. To customize "
 "other parts of the page like the header and footer switch to editing the "
 "template using the settings sidebar."
 msgstr ""
@@ -443,11 +270,11 @@ msgstr ""
 "le pied de page, basculer sur le mode d’édition du gabarit en utilisant la "
 "barre latérale des réglages."
 
-#: wp-includes/js/dist/edit-site.js:20930
+#: wp-includes/js/dist/edit-site.js:15574
 msgid "Editing a template"
 msgstr "Modification d’un gabarit"
 
-#: wp-includes/js/dist/edit-site.js:20960
+#: wp-includes/js/dist/edit-site.js:15604
 msgid ""
 "Note that the same template can be used by multiple pages, so any changes "
 "made here may affect other pages on the site. To switch back to editing the "
@@ -458,138 +285,457 @@ msgstr ""
 "votre site. Pour basculer et revenir à l’édition du contenu de la page, "
 "cliquer sur le bouton de « Retour » dans la barre d’outils."
 
-#: wp-includes/js/dist/edit-site.js:21238
+#: wp-includes/js/dist/edit-site.js:18866
 msgid "An error occurred while creating the site export."
 msgstr "Une erreur est apparue durant la création de l’export du site."
 
-#: wp-includes/js/dist/edit-site.js:21248
+#: wp-includes/js/dist/edit-site.js:18876
 msgid "Download your theme with updated templates and styles."
 msgstr "Télécharger votre thème avec les gabarits et styles mis à jour."
 
-#: wp-includes/js/dist/edit-site.js:21251
+#: wp-includes/js/dist/edit-site.js:18879
 msgctxt "site exporter menu item"
 msgid "Export"
 msgstr "Exporter"
 
-#: wp-includes/js/dist/edit-site.js:21264
+#: wp-includes/js/dist/edit-site.js:18892
 msgid "Welcome Guide"
 msgstr "Prise en main"
 
-#: wp-includes/js/dist/edit-site.js:21303
-#: wp-includes/js/dist/edit-site.js:21765
-#: wp-includes/js/dist/edit-site.js:22208
-#: wp-includes/js/dist/edit-site.js:24396
-#: wp-includes/js/dist/edit-site.js:26717
+#: wp-includes/js/dist/edit-site.js:18931
+#: wp-includes/js/dist/edit-site.js:19465
+#: wp-includes/js/dist/edit-site.js:33018
+#: wp-includes/js/dist/edit-site.js:35244
+#: wp-includes/js/dist/edit-site.js:37444
 msgid "Edit"
 msgstr "Modifier"
 
 #. translators: Admin document title. 1: Admin screen name, 2: Network or site name.
-#: wp-includes/js/dist/edit-site.js:21371
+#: wp-includes/js/dist/edit-site.js:18999
 msgid "%1$s ‹ %2$s ‹ Editor — Retraceur"
 msgstr "%1$s ‹ %2$s ‹ Editeur — Retraceur"
 
 #. translators: A breadcrumb trail for the Admin document title. 1: title of template being edited, 2: type of template (Template or Template Part).
-#: wp-includes/js/dist/edit-site.js:21420
+#: wp-includes/js/dist/edit-site.js:19048
 msgctxt "breadcrumb trail"
 msgid "%1$s ‹ %2$s"
 msgstr "%1$s ‹ %2$s"
 
-#: wp-includes/js/dist/edit-site.js:21625
+#: wp-includes/js/dist/edit-site.js:19348
 msgid "Site Preview"
 msgstr "Aperçu du site"
 
 #. translators: %s: Title of the created post or template, e.g: "Hello world".
-#: wp-includes/js/dist/edit-site.js:21757
-#: wp-includes/js/dist/edit-site.js:26141
-#: wp-includes/js/dist/edit-site.js:26709
-#: wp-includes/js/dist/edit-site.js:27951
-#: wp-includes/js/dist/edit-site.js:28657
+#: wp-includes/js/dist/edit-site.js:19457
+#: wp-includes/js/dist/edit-site.js:36867
+#: wp-includes/js/dist/edit-site.js:37436
+#: wp-includes/js/dist/edit-site.js:38680
+#: wp-includes/js/dist/edit-site.js:39141
 msgid "\"%s\" successfully created."
 msgstr "« %s » créé avec succès."
 
-#: wp-includes/js/dist/edit-site.js:21758
-#: wp-includes/js/dist/edit-site.js:26142
-#: wp-includes/js/dist/edit-site.js:26710
-#: wp-includes/js/dist/edit-site.js:27952
-#: wp-includes/js/dist/edit-site.js:28658
+#: wp-includes/js/dist/edit-site.js:19458
+#: wp-includes/js/dist/edit-site.js:36868
+#: wp-includes/js/dist/edit-site.js:37437
+#: wp-includes/js/dist/edit-site.js:38681
+#: wp-includes/js/dist/edit-site.js:39142
 msgid "(no title)"
 msgstr "(sans titre)"
 
-#: wp-includes/js/dist/edit-site.js:21830
+#: wp-includes/js/dist/edit-site.js:19517
 msgid "Open Navigation"
 msgstr "Ouvrir la navigation"
 
-#: wp-includes/js/dist/edit-site.js:21936
+#: wp-includes/js/dist/edit-site.js:19803
+msgid "Move left"
+msgstr "Déplacer à gauche"
+
+#: wp-includes/js/dist/edit-site.js:19803
+#: wp-includes/js/dist/edit-site.js:33152
+msgid "Move up"
+msgstr "Déplacer au dessus"
+
+#: wp-includes/js/dist/edit-site.js:19819
+msgid "Move right"
+msgstr "Déplacer à droite"
+
+#: wp-includes/js/dist/edit-site.js:19819
+#: wp-includes/js/dist/edit-site.js:33163
+msgid "Move down"
+msgstr "Déplacer en dessous"
+
+#. translators: %s: The title of the media item.
+#: wp-includes/js/dist/edit-site.js:19894
+msgid "Replace %s"
+msgstr "Remplacer %s"
+
+#: wp-includes/js/dist/edit-site.js:19898
+#: wp-includes/js/dist/edit-site.js:20016
+msgid "Replace"
+msgstr "Remplacer"
+
+#: wp-includes/js/dist/edit-site.js:19944
+#: wp-includes/js/dist/edit-site.js:20061
+msgid "Remove"
+msgstr "Retirer"
+
+#: wp-includes/js/dist/edit-site.js:20258
+msgid "Choose files"
+msgstr "Choisir des fichiers"
+
+#: wp-includes/js/dist/edit-site.js:20258
+msgid "Choose file"
+msgstr "Choisir un fichier"
+
+#: wp-includes/js/dist/edit-site.js:20294
+msgid "Invalid"
+msgstr "Non valide"
+
+#: wp-includes/js/dist/edit-site.js:20504
+msgid "Site Title"
+msgstr "Titre du site"
+
+#: wp-includes/js/dist/edit-site.js:20505
+msgid "Displays in your site's layout via the Site Title block."
+msgstr ""
+"S'affiche dans la mise en page de votre site via le bloc « Titre du site »."
+
+#: wp-includes/js/dist/edit-site.js:20513
+msgid "Site Tagline"
+msgstr "Le slogan du site."
+
+#: wp-includes/js/dist/edit-site.js:20514
+msgid ""
+"In a few words, explain what this site is about. Displays in your site's "
+"layout via the Site Tagline block."
+msgstr ""
+"Expliquez en quelques mots le thème de ce site. Ce texte s'affiche dans la "
+"mise en page de votre site via le bloc « Slogan du site »."
+
+#: wp-includes/js/dist/edit-site.js:20522
+msgid "Site Logo"
+msgstr "Logo du site"
+
+#: wp-includes/js/dist/edit-site.js:20523
+msgid "Displays in your site's layout via the Site Logo block."
+msgstr ""
+"S'affiche dans la mise en page de votre site via le bloc « Logo du site »."
+
+#: wp-includes/js/dist/edit-site.js:20526
+msgid "Choose logo"
+msgstr "Choisir un logo"
+
+#: wp-includes/js/dist/edit-site.js:20535
+msgid "Site Icon"
+msgstr "Icône de site"
+
+#: wp-includes/js/dist/edit-site.js:20536
+msgid ""
+"Shown in browser tabs, bookmarks, and mobile apps. It should be square and "
+"at least 512 by 512 pixels."
+msgstr ""
+"Affichée dans les onglets du navigateur, les favoris et les applications "
+"mobiles. Elle doit être carrée et mesurer au moins 512 × 512 pixels."
+
+#: wp-includes/js/dist/edit-site.js:20539
+msgid "Choose icon"
+msgstr "Choisir une icône"
+
+#: wp-includes/js/dist/edit-site.js:20548
+msgid "Open Graph Image"
+msgstr "Image Open Graph"
+
+#: wp-includes/js/dist/edit-site.js:20549
+msgid ""
+"Shown in social networks. It should be a landscape image and at least 1200 "
+"by 630 pixels."
+msgstr ""
+"Affichée sur les réseaux sociaux. Il doit s'agir d'une image au format "
+"paysage d'au moins 1 200 × 630 pixels."
+
+#: wp-includes/js/dist/edit-site.js:20552
+msgid "Choose image"
+msgstr "Choisir une image"
+
+#: wp-includes/js/dist/edit-site.js:20768
+#: wp-includes/js/dist/edit-site.js:20777
+msgid "Link"
+msgstr "Lien"
+
+#: wp-includes/js/dist/edit-site.js:20769
+#: wp-includes/js/dist/edit-site.js:20778
+msgid "Any Link"
+msgstr "Tout lien"
+
+#: wp-includes/js/dist/edit-site.js:20770
+#: wp-includes/js/dist/edit-site.js:20779
+msgid "Visited"
+msgstr "Visité"
+
+#: wp-includes/js/dist/edit-site.js:20771
+#: wp-includes/js/dist/edit-site.js:20780
+#: wp-includes/js/dist/edit-site.js:20788
+msgid "Hover"
+msgstr "Survol"
+
+#: wp-includes/js/dist/edit-site.js:20772
+#: wp-includes/js/dist/edit-site.js:20781
+#: wp-includes/js/dist/edit-site.js:20789
+msgid "Focus"
+msgstr "Focus"
+
+#: wp-includes/js/dist/edit-site.js:20773
+#: wp-includes/js/dist/edit-site.js:20782
+#: wp-includes/js/dist/edit-site.js:20790
+msgid "Focus-visible"
+msgstr "Focus visible"
+
+#: wp-includes/js/dist/edit-site.js:20774
+#: wp-includes/js/dist/edit-site.js:20783
+#: wp-includes/js/dist/edit-site.js:20791
+msgid "Active"
+msgstr "Actif"
+
+#: wp-includes/js/dist/edit-site.js:20795
+msgid "Tablet"
+msgstr "Tablette"
+
+#: wp-includes/js/dist/edit-site.js:20796
+msgid "Mobile"
+msgstr "Mobile"
+
+#: wp-includes/js/dist/edit-site.js:20973
+#: wp-includes/js/dist/edit-site.js:20991
+#: wp-includes/js/dist/edit-site.js:32313
+msgid "Default"
+msgstr "Défaut"
+
+#: wp-includes/js/dist/edit-site.js:21168
+msgctxt "Uppercase letter A"
+msgid "A"
+msgstr "A"
+
+#: wp-includes/js/dist/edit-site.js:21169
+msgctxt "Lowercase letter A"
+msgid "a"
+msgstr "A"
+
+#. translators: %d: number of results.
+#: wp-includes/js/dist/edit-site.js:21594
+msgid "%d result found."
+msgid_plural "%d results found."
+msgstr[0] "%d résultat trouvé."
+msgstr[1] "%d résultat trouvés."
+
+#: wp-includes/js/dist/edit-site.js:21605
+msgid "No blocks found."
+msgstr "Aucun bloc trouvé."
+
+#. translators: 1: variation title. 2: variation description.
+#: wp-includes/js/dist/edit-site.js:21765
+msgctxt "variation label"
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+#: wp-includes/js/dist/edit-site.js:21865
+msgctxt "font weight"
+msgid "Thin"
+msgstr "Mince"
+
+#: wp-includes/js/dist/edit-site.js:21866
+msgctxt "font weight"
+msgid "Extra-light"
+msgstr "Très léger"
+
+#: wp-includes/js/dist/edit-site.js:21867
+msgctxt "font weight"
+msgid "Light"
+msgstr "Léger"
+
+#: wp-includes/js/dist/edit-site.js:21868
+msgctxt "font weight"
+msgid "Normal"
+msgstr "Normale"
+
+#: wp-includes/js/dist/edit-site.js:21869
+msgctxt "font weight"
+msgid "Medium"
+msgstr "Moyen"
+
+#: wp-includes/js/dist/edit-site.js:21870
+msgctxt "font weight"
+msgid "Semi-bold"
+msgstr "Semi gras"
+
+#: wp-includes/js/dist/edit-site.js:21871
+msgctxt "font weight"
+msgid "Bold"
+msgstr "Gras"
+
+#: wp-includes/js/dist/edit-site.js:21872
+msgctxt "font weight"
+msgid "Extra-bold"
+msgstr "Extra gras"
+
+#: wp-includes/js/dist/edit-site.js:21873
+msgctxt "font weight"
+msgid "Black"
+msgstr "Noir"
+
+#: wp-includes/js/dist/edit-site.js:21876
+msgctxt "font style"
+msgid "Normal"
+msgstr "Normale"
+
+#: wp-includes/js/dist/edit-site.js:21877
+msgctxt "font style"
+msgid "Italic"
+msgstr "Italique"
+
+#: wp-includes/js/dist/edit-site.js:21946
+msgctxt "font categories"
+msgid "All"
+msgstr "Toutes"
+
+#: wp-includes/js/dist/edit-site.js:31998
+msgctxt "Font library"
+msgid "Library"
+msgstr "Librairie"
+
+#: wp-includes/js/dist/edit-site.js:32002
+msgctxt "noun"
+msgid "Upload"
+msgstr "Chargement"
+
+#: wp-includes/js/dist/edit-site.js:32039
+msgid "Manage the fonts used on the site."
+msgstr "Gérer les polices utilisées sur ce site."
+
+#: wp-includes/js/dist/edit-site.js:32040
+msgid "Text"
+msgstr "Texte"
+
+#: wp-includes/js/dist/edit-site.js:32043
+msgid "Manage the fonts and typography used on the links."
+msgstr "Gérer les polices et la typographie utilisées sur ce site."
+
+#: wp-includes/js/dist/edit-site.js:32044
+msgid "Links"
+msgstr "Liens"
+
+#: wp-includes/js/dist/edit-site.js:32047
+msgid "Manage the fonts and typography used on headings."
+msgstr "Gérer les polices et la typographie utilisées dans les titres."
+
+#: wp-includes/js/dist/edit-site.js:32048
+msgid "Headings"
+msgstr "Titres"
+
+#: wp-includes/js/dist/edit-site.js:32051
+msgid "Manage the fonts and typography used on captions."
+msgstr "Gérer les polices et la typographie utilisées dans les légendes."
+
+#: wp-includes/js/dist/edit-site.js:32052
+msgid "Captions"
+msgstr "Légendes"
+
+#: wp-includes/js/dist/edit-site.js:32055
+msgid "Manage the fonts and typography used on buttons."
+msgstr "Gérer les polices et la typographie utilisées dans les boutons."
+
+#: wp-includes/js/dist/edit-site.js:32056
+msgid "Buttons"
+msgstr "Boutons"
+
+#: wp-includes/js/dist/edit-site.js:32242
+#: wp-includes/js/dist/edit-site.js:32904
+#: wp-includes/js/dist/edit-site.js:33007
+#: wp-includes/js/dist/edit-site.js:35025
+msgid "Rename"
+msgstr "Renommer"
+
+#: wp-includes/js/dist/edit-site.js:32246
+#: wp-includes/js/dist/edit-site.js:32967
+#: wp-includes/js/dist/edit-site.js:33039
+#: wp-includes/js/dist/edit-site.js:35112
+#: wp-includes/js/dist/edit-site.js:35119
+msgid "Delete"
+msgstr "Supprimer"
+
+#: wp-includes/js/dist/edit-site.js:32252
+msgid "Reset"
+msgstr "Réinitialiser"
+
+#. translators: %d: Number of Styles revisions.
+#: wp-includes/js/dist/edit-site.js:32664
+msgid "%d Revision"
+msgid_plural "%d Revisions"
+msgstr[0] "%d révision"
+msgstr[1] "%d révisions"
+
+#: wp-includes/js/dist/edit-site.js:32747
 msgid "Style Book"
 msgstr "Livre de style"
 
-#: wp-includes/js/dist/edit-site.js:22103
+#: wp-includes/js/dist/edit-site.js:32913
 msgid "Navigation title"
 msgstr "Titre de la navigation"
 
-#: wp-includes/js/dist/edit-site.js:22105
-#: wp-includes/js/dist/edit-site.js:25941
-#: wp-includes/js/dist/edit-site.js:27753
+#: wp-includes/js/dist/edit-site.js:32915
+#: wp-includes/js/dist/edit-site.js:36667
+#: wp-includes/js/dist/edit-site.js:38482
 msgid "Name"
 msgstr "Nom"
 
-#: wp-includes/js/dist/edit-site.js:22115
-#: wp-includes/js/dist/edit-site.js:28699
-#: wp-includes/js/dist/edit-site.js:28926
+#: wp-includes/js/dist/edit-site.js:32925
+#: wp-includes/js/dist/edit-site.js:39182
+#: wp-includes/js/dist/edit-site.js:39381
 msgid "Cancel"
 msgstr "Annuler"
 
-#: wp-includes/js/dist/edit-site.js:22159
+#: wp-includes/js/dist/edit-site.js:32969
 msgid "Are you sure you want to delete this Navigation Menu?"
 msgstr "Êtes vous certain·e de vouloir supprimer ce menu de navigation ?"
 
-#: wp-includes/js/dist/edit-site.js:22186
-#: wp-includes/js/dist/edit-site.js:24308
+#: wp-includes/js/dist/edit-site.js:32996
+#: wp-includes/js/dist/edit-site.js:35156
 msgid "Actions"
 msgstr "Actions"
 
-#: wp-includes/js/dist/edit-site.js:22218
-#: wp-includes/js/dist/edit-site.js:26794
+#: wp-includes/js/dist/edit-site.js:33028
+#: wp-includes/js/dist/edit-site.js:37521
 msgid "Duplicate"
 msgstr "Dupliquer"
 
 #. translators: %s: block name
-#: wp-includes/js/dist/edit-site.js:22287
+#: wp-includes/js/dist/edit-site.js:33099
 msgid "Remove %s"
 msgstr "Retirer %s"
 
 #. translators: %s: block name
-#: wp-includes/js/dist/edit-site.js:22292
+#: wp-includes/js/dist/edit-site.js:33104
 msgid "Go to %s"
 msgstr "Aller à %s"
 
-#: wp-includes/js/dist/edit-site.js:22325
+#: wp-includes/js/dist/edit-site.js:33137
 msgid "Options"
 msgstr "Options"
 
-#: wp-includes/js/dist/edit-site.js:22340
-msgid "Move up"
-msgstr "Déplacer au dessus"
-
-#: wp-includes/js/dist/edit-site.js:22351
-msgid "Move down"
-msgstr "Déplacer en dessous"
-
 #. translators: %s: the index of the menu in the list of menus.
-#: wp-includes/js/dist/edit-site.js:22487
-#: wp-includes/js/dist/edit-site.js:22793
+#: wp-includes/js/dist/edit-site.js:33307
+#: wp-includes/js/dist/edit-site.js:33613
 msgid "(no title %s)"
 msgstr "(sans titre %s)"
 
 #. translators: 1: title of the menu. 2: status of the menu (draft, pending, etc.).
-#: wp-includes/js/dist/edit-site.js:22496
-#: wp-includes/js/dist/edit-site.js:22800
+#: wp-includes/js/dist/edit-site.js:33316
+#: wp-includes/js/dist/edit-site.js:33620
 msgctxt "menu label"
 msgid "%1$s (%2$s)"
 msgstr "%1$s (%2$s)"
 
-#: wp-includes/js/dist/edit-site.js:22531
-#: wp-includes/js/dist/edit-site.js:22589
+#: wp-includes/js/dist/edit-site.js:33351
+#: wp-includes/js/dist/edit-site.js:33409
 msgid ""
 "Navigation Menus are a curated collection of blocks that allow visitors to "
 "get around your site."
@@ -597,116 +743,112 @@ msgstr ""
 "Les menus de navigation sont une collection organisée de blocs qui "
 "permettent aux visiteur·euse·s de se déplacer sur votre site."
 
-#: wp-includes/js/dist/edit-site.js:22601
+#: wp-includes/js/dist/edit-site.js:33421
 msgid "Navigation Menu missing."
 msgstr "Menu de navigation manquant."
 
-#: wp-includes/js/dist/edit-site.js:22626
+#: wp-includes/js/dist/edit-site.js:33446
 msgid "This Navigation Menu is empty."
 msgstr "Ce menu de navigation est vide."
 
-#: wp-includes/js/dist/edit-site.js:22663
+#: wp-includes/js/dist/edit-site.js:33483
 msgid "Navigation Menu successfully deleted."
 msgstr "Menu de navigation supprimé avec succès."
 
 #. translators: %s: error message describing why the navigation menu could not be deleted.
-#: wp-includes/js/dist/edit-site.js:22673
+#: wp-includes/js/dist/edit-site.js:33493
 msgid "Unable to delete Navigation Menu (%s)."
 msgstr "Impossible de supprimer ce menu de navigation (%s)."
 
-#: wp-includes/js/dist/edit-site.js:22718
+#: wp-includes/js/dist/edit-site.js:33538
 msgid "Renamed Navigation Menu"
 msgstr "Menu de navigation renommé"
 
 #. translators: %s: error message describing why the navigation menu could not be renamed.
-#: wp-includes/js/dist/edit-site.js:22726
+#: wp-includes/js/dist/edit-site.js:33546
 msgid "Unable to rename Navigation Menu (%s)."
 msgstr "Impossible de renommer ce menu de navigation (%s)."
 
 #. translators: %s: Navigation menu title
-#: wp-includes/js/dist/edit-site.js:22750
+#: wp-includes/js/dist/edit-site.js:33570
 msgctxt "navigation menu"
 msgid "%s (Copy)"
 msgstr "%s (Copie)"
 
-#: wp-includes/js/dist/edit-site.js:22761
+#: wp-includes/js/dist/edit-site.js:33581
 msgid "Duplicated Navigation Menu"
 msgstr "Menu de navigation dupliqué"
 
 #. translators: %s: error message describing why the navigation menu could not be deleted.
-#: wp-includes/js/dist/edit-site.js:22770
+#: wp-includes/js/dist/edit-site.js:33590
 msgid "Unable to duplicate Navigation Menu (%s)."
 msgstr "Impossible de dupliquer ce menu de navigation (%s)."
 
-#: wp-includes/js/dist/edit-site.js:22835
+#: wp-includes/js/dist/edit-site.js:33655
 msgid "No Navigation Menus found."
 msgstr "Aucun menu de navigation trouvé."
 
-#: wp-includes/js/dist/edit-site.js:22875
+#: wp-includes/js/dist/edit-site.js:33695
 msgid "Manage your Navigation Menus."
 msgstr "Gérer vos menus de navigation."
 
-#: wp-includes/js/dist/edit-site.js:23375
+#: wp-includes/js/dist/edit-site.js:34527
 msgid "Uncategorized"
 msgstr "Non classé"
 
-#: wp-includes/js/dist/edit-site.js:23431
+#: wp-includes/js/dist/edit-site.js:34583
 msgid "My patterns"
 msgstr "Mes compositions"
 
-#: wp-includes/js/dist/edit-site.js:23436
+#: wp-includes/js/dist/edit-site.js:34588
 msgid "All patterns"
 msgstr "Toutes les compositions"
 
-#: wp-includes/js/dist/edit-site.js:23437
+#: wp-includes/js/dist/edit-site.js:34589
 msgid "A list of all patterns from all sources."
 msgstr ""
 "Une liste de toutes les compositions en provenance de toutes les sources."
 
-#: wp-includes/js/dist/edit-site.js:23512
-msgid "All template parts"
-msgstr "Toutes les portions de gabarit"
-
-#: wp-includes/js/dist/edit-site.js:23571
+#: wp-includes/js/dist/edit-site.js:34730
 msgid "Manage what patterns are available when editing the site."
 msgstr "Gérer les compostions disponibles lors de l’édition de votre site."
 
-#: wp-includes/js/dist/edit-site.js:23577
+#: wp-includes/js/dist/edit-site.js:34736
 msgid "Loading items…"
 msgstr "Chargement des éléments…"
 
-#: wp-includes/js/dist/edit-site.js:23579
+#: wp-includes/js/dist/edit-site.js:34738
 msgid "No items found"
 msgstr "Aucun élément trouvé."
 
-#: wp-includes/js/dist/edit-site.js:24068
+#: wp-includes/js/dist/edit-site.js:34915
 msgid "Import pattern from JSON"
 msgstr "Importer la composition à partir du JSON"
 
 #. translators: %s: The imported pattern's title.
-#: wp-includes/js/dist/edit-site.js:24145
+#: wp-includes/js/dist/edit-site.js:34993
 msgid "Imported \"%s\" from JSON."
 msgstr "« %s » a été importé à partir du JSON."
 
 #. translators: %s: The pattern category's name
-#: wp-includes/js/dist/edit-site.js:24244
+#: wp-includes/js/dist/edit-site.js:35092
 msgctxt "pattern category"
 msgid "\"%s\" deleted."
 msgstr "« %s » supprimée."
 
-#: wp-includes/js/dist/edit-site.js:24254
+#: wp-includes/js/dist/edit-site.js:35102
 msgid "An error occurred while deleting the pattern category."
 msgstr ""
 "Une erreur est apparue lors de la suppression de la catégorie de composition."
 
 #. translators: %s: The pattern category's name.
-#: wp-includes/js/dist/edit-site.js:24275
+#: wp-includes/js/dist/edit-site.js:35123
 msgctxt "pattern category"
 msgid "Delete \"%s\"?"
 msgstr "Supprimer « %s » ?"
 
 #. translators: %s: The pattern category's name.
-#: wp-includes/js/dist/edit-site.js:24282
+#: wp-includes/js/dist/edit-site.js:35130
 msgid ""
 "Are you sure you want to delete the category \"%s\"? The patterns will not "
 "be deleted."
@@ -714,77 +856,44 @@ msgstr ""
 "Êtes-vous certain·e de vouloir supprimer la catégorie « %s » ? Les "
 "compositions ne seront pas supprimées."
 
-#: wp-includes/js/dist/edit-site.js:24352
+#: wp-includes/js/dist/edit-site.js:35200
 msgid "Deactivate"
 msgstr "Désactiver"
 
-#: wp-includes/js/dist/edit-site.js:24418
+#: wp-includes/js/dist/edit-site.js:35266
 msgid "Quick Edit"
 msgstr "Modification rapide"
 
-#: wp-includes/js/dist/edit-site.js:24535
+#: wp-includes/js/dist/edit-site.js:35316
 msgid "Empty template part"
 msgstr "Portion de gabarit vide"
 
-#: wp-includes/js/dist/edit-site.js:24536
+#: wp-includes/js/dist/edit-site.js:35317
 msgid "Empty pattern"
 msgstr "Composition vide"
 
-#: wp-includes/js/dist/edit-site.js:24550
-#: wp-includes/js/dist/edit-site.js:26373
+#: wp-includes/js/dist/edit-site.js:35331
+#: wp-includes/js/dist/edit-site.js:37100
 msgid "Preview"
 msgstr "Aperçu"
 
-#: wp-includes/js/dist/edit-site.js:24558
-msgctxt "pattern (singular)"
-msgid "Synced"
-msgstr "Synchronisée"
-
-#: wp-includes/js/dist/edit-site.js:24559
-msgid "Patterns that are kept in sync across the site."
-msgstr "Compositions maintenues synchronisées partout sur le site."
-
-#: wp-includes/js/dist/edit-site.js:24563
-msgctxt "pattern (singular)"
-msgid "Not synced"
-msgstr "Non synchronisée"
-
-#: wp-includes/js/dist/edit-site.js:24564
-msgid "Patterns that can be changed freely without affecting the site."
-msgstr "Compositions qui peuvent être modifiées sans impacter le site."
-
-#: wp-includes/js/dist/edit-site.js:24570
-msgid "Sync status"
-msgstr "Statut de synchronisation"
-
-#: wp-includes/js/dist/edit-site.js:24614
-#: wp-includes/js/dist/edit-site.js:25505
-#: wp-includes/js/dist/edit-site.js:26418
-#: wp-includes/js/dist/edit-site.js:27300
-msgid "Author"
-msgstr "Auteur·ice"
-
-#: wp-includes/js/dist/edit-site.js:24665
+#: wp-includes/js/dist/edit-site.js:35355
 msgid "All Template Parts"
 msgstr "Toutes les portions de gabarit"
 
-#: wp-includes/js/dist/edit-site.js:24666
+#: wp-includes/js/dist/edit-site.js:35356
 msgid "Includes every template part defined for any area."
 msgstr "Inclue chaque portion de gabarit définie quelque soit la zone."
 
-#: wp-includes/js/dist/edit-site.js:24908
+#: wp-includes/js/dist/edit-site.js:35655
 msgid "Active templates"
 msgstr "Gabarits actifs"
 
-#: wp-includes/js/dist/edit-site.js:24920
+#: wp-includes/js/dist/edit-site.js:35667
 msgid "Created templates"
 msgstr "Gabarits créés"
 
-#: wp-includes/js/dist/edit-site.js:24982
-msgid "All templates"
-msgstr "Tous les gabarits"
-
-#: wp-includes/js/dist/edit-site.js:25005
+#: wp-includes/js/dist/edit-site.js:35787
 msgid ""
 "Create new templates, or reset any customizations made to the templates "
 "supplied by your theme."
@@ -793,101 +902,107 @@ msgstr ""
 "aux gabarits fournis par votre thème."
 
 #. translators: %1s: Name of the post type e.g: "Post"; %2s: Slug of the post type e.g: "book".
-#: wp-includes/js/dist/edit-site.js:25152
-#: wp-includes/js/dist/edit-site.js:26945
+#: wp-includes/js/dist/edit-site.js:35934
+#: wp-includes/js/dist/edit-site.js:37672
 msgid "Archive: %1$s (%2$s)"
 msgstr "Archive : %1$s (%2$s)"
 
 #. translators: %s: Name of the post type e.g: "Post".
-#: wp-includes/js/dist/edit-site.js:25159
-#: wp-includes/js/dist/edit-site.js:26952
+#: wp-includes/js/dist/edit-site.js:35941
+#: wp-includes/js/dist/edit-site.js:37679
 msgid "Archive: %s"
 msgstr "Archive : %s"
 
 #. translators: %s: Name of the post type e.g: "Post".
-#: wp-includes/js/dist/edit-site.js:25167
-#: wp-includes/js/dist/edit-site.js:26960
+#: wp-includes/js/dist/edit-site.js:35949
+#: wp-includes/js/dist/edit-site.js:37687
 msgid "Displays an archive with the latest posts of type: %s."
 msgstr "Affiche une archive avec les dernières publications du type : %s."
 
 #. translators: %s: Name of the post type e.g: "Post".
-#: wp-includes/js/dist/edit-site.js:25223
-#: wp-includes/js/dist/edit-site.js:27021
+#: wp-includes/js/dist/edit-site.js:36005
+#: wp-includes/js/dist/edit-site.js:37748
 msgid "Single item: %s"
 msgstr "Élément unique : %s"
 
 #. translators: 1: Name of the template e.g: "Single Item: Post". 2: Slug of the post type e.g: "book".
-#: wp-includes/js/dist/edit-site.js:25229
-#: wp-includes/js/dist/edit-site.js:27027
+#: wp-includes/js/dist/edit-site.js:36011
+#: wp-includes/js/dist/edit-site.js:37754
 msgctxt "post type menu label"
 msgid "%1$s (%2$s)"
 msgstr "%1$s (%2$s)"
 
 #. translators: 1: Name of the post type e.g: "Post". 2: Slug of the post type e.g: "book".
-#: wp-includes/js/dist/edit-site.js:25234
-#: wp-includes/js/dist/edit-site.js:27032
+#: wp-includes/js/dist/edit-site.js:36016
+#: wp-includes/js/dist/edit-site.js:37759
 msgctxt "post type menu label"
 msgid "Single item: %1$s (%2$s)"
 msgstr "Élément unique : %1$s (%2$s)"
 
 #. translators: %s: Name of the post type e.g: "Post".
-#: wp-includes/js/dist/edit-site.js:25250
-#: wp-includes/js/dist/edit-site.js:27048
+#: wp-includes/js/dist/edit-site.js:36032
+#: wp-includes/js/dist/edit-site.js:37775
 msgid "Displays a single item: %s."
 msgstr "Afficher un élément unique : %s."
 
 #. translators: 1: Name of the template e.g: "Products by Category". 2: Slug of the taxonomy e.g: "product_cat".
-#: wp-includes/js/dist/edit-site.js:25368
-#: wp-includes/js/dist/edit-site.js:27167
+#: wp-includes/js/dist/edit-site.js:36150
+#: wp-includes/js/dist/edit-site.js:37894
 msgctxt "taxonomy template menu label"
 msgid "%1$s (%2$s)"
 msgstr "%1$s (%2$s)"
 
 #. translators: 1: Name of the taxonomy e.g: "Category". 2: Slug of the taxonomy e.g: "product_cat".
-#: wp-includes/js/dist/edit-site.js:25373
-#: wp-includes/js/dist/edit-site.js:27172
+#: wp-includes/js/dist/edit-site.js:36155
+#: wp-includes/js/dist/edit-site.js:37899
 msgctxt "taxonomy menu label"
 msgid "%1$s (%2$s)"
 msgstr "%1$s (%2$s)"
 
 #. translators: %s: Name of the taxonomy e.g: "Product Categories".
-#: wp-includes/js/dist/edit-site.js:25386
-#: wp-includes/js/dist/edit-site.js:27185
+#: wp-includes/js/dist/edit-site.js:36168
+#: wp-includes/js/dist/edit-site.js:37912
 msgid "Displays taxonomy: %s."
 msgstr "Affiche la taxonomie : %s."
 
-#: wp-includes/js/dist/edit-site.js:25463
-#: wp-includes/js/dist/edit-site.js:27262
+#: wp-includes/js/dist/edit-site.js:36245
+#: wp-includes/js/dist/edit-site.js:37989
 msgid "Displays latest posts written by a single author."
 msgstr "Affiche les derniers articles publiés par un utilisateur·ice unique."
 
 #. translators: %s: Name of the author e.g: "Admin".
-#: wp-includes/js/dist/edit-site.js:25496
+#: wp-includes/js/dist/edit-site.js:36278
 msgid "Author: %s"
 msgstr "Auteur·ice : %s"
 
-#: wp-includes/js/dist/edit-site.js:25506
-#: wp-includes/js/dist/edit-site.js:27301
+#: wp-includes/js/dist/edit-site.js:36287
+#: wp-includes/js/dist/edit-site.js:37145
+#: wp-includes/js/dist/edit-site.js:38027
+msgid "Author"
+msgstr "Auteur·ice"
+
+#: wp-includes/js/dist/edit-site.js:36288
+#: wp-includes/js/dist/edit-site.js:38028
 msgid "Search Authors"
 msgstr "Rechercher des auteur·ice·s"
 
-#: wp-includes/js/dist/edit-site.js:25507
-#: wp-includes/js/dist/edit-site.js:27302
+#: wp-includes/js/dist/edit-site.js:36289
+#: wp-includes/js/dist/edit-site.js:38029
 msgid "No authors found."
 msgstr "Aucun·e auteur·ice trouvé·e."
 
-#: wp-includes/js/dist/edit-site.js:25508
-#: wp-includes/js/dist/edit-site.js:27303
+#: wp-includes/js/dist/edit-site.js:36290
+#: wp-includes/js/dist/edit-site.js:38030
 msgid "All Authors"
 msgstr "Tou·te·s les auteur·ice·s"
 
-#: wp-includes/js/dist/edit-site.js:25672
-#: wp-includes/js/dist/edit-site.js:27540
+#: wp-includes/js/dist/edit-site.js:36457
+#: wp-includes/js/dist/edit-site.js:38270
 msgid "Suggestions list"
 msgstr "Liste de suggestions"
 
-#: wp-includes/js/dist/edit-site.js:25718
-#: wp-includes/js/dist/edit-site.js:27588
+#: wp-includes/js/dist/edit-site.js:36503
+#: wp-includes/js/dist/edit-site.js:38318
 msgid ""
 "Select whether to create a single template for all items or a specific one."
 msgstr ""
@@ -895,30 +1010,30 @@ msgstr ""
 "ou un élément en particulier."
 
 #. translators: The user is given the choice to set up a template for all items of a post type or taxonomy, or just a specific one.
-#: wp-includes/js/dist/edit-site.js:25763
-#: wp-includes/js/dist/edit-site.js:27633
+#: wp-includes/js/dist/edit-site.js:36548
+#: wp-includes/js/dist/edit-site.js:38363
 msgid "For all items"
 msgstr "Pour tous les éléments"
 
 #. translators: The user is given the choice to set up a template for all items of a post type or taxonomy, or just a specific one.
-#: wp-includes/js/dist/edit-site.js:25793
-#: wp-includes/js/dist/edit-site.js:27663
+#: wp-includes/js/dist/edit-site.js:36578
+#: wp-includes/js/dist/edit-site.js:38393
 msgid "For a specific item"
 msgstr "Pour un élément en particulier"
 
-#: wp-includes/js/dist/edit-site.js:25813
-#: wp-includes/js/dist/edit-site.js:27683
+#: wp-includes/js/dist/edit-site.js:36598
+#: wp-includes/js/dist/edit-site.js:38413
 msgid "This template will be used only for the specific item chosen."
 msgstr ""
 "Ce gabarit sera uniquement utilisé pour l’élément particulier sélectionné."
 
-#: wp-includes/js/dist/edit-site.js:25910
-#: wp-includes/js/dist/edit-site.js:27722
+#: wp-includes/js/dist/edit-site.js:36637
+#: wp-includes/js/dist/edit-site.js:38452
 msgid "Custom Template"
 msgstr "Gabarit personnalisé"
 
-#: wp-includes/js/dist/edit-site.js:25947
-#: wp-includes/js/dist/edit-site.js:27759
+#: wp-includes/js/dist/edit-site.js:36673
+#: wp-includes/js/dist/edit-site.js:38488
 msgid ""
 "Describe the template, e.g. \"Post with sidebar\". A custom template can be "
 "manually applied to any post or page."
@@ -926,162 +1041,125 @@ msgstr ""
 "Décrivez le gabarit, ex : « Publication avec barre latérale ». Un gabarit "
 "personnalisé peut être appliqué manuellement à toute publication."
 
-#: wp-includes/js/dist/edit-site.js:25976
-#: wp-includes/js/dist/edit-site.js:27788
+#: wp-includes/js/dist/edit-site.js:36702
+#: wp-includes/js/dist/edit-site.js:38517
 msgid "Create"
 msgstr "Créer"
 
 #. translators: %s: The homepage url.
-#: wp-includes/js/dist/edit-site.js:26100
-#: wp-includes/js/dist/edit-site.js:27912
+#: wp-includes/js/dist/edit-site.js:36826
+#: wp-includes/js/dist/edit-site.js:38641
 msgid "E.g. %s"
 msgstr "Ex : %s"
 
-#: wp-includes/js/dist/edit-site.js:26149
-#: wp-includes/js/dist/edit-site.js:27959
+#: wp-includes/js/dist/edit-site.js:36875
+#: wp-includes/js/dist/edit-site.js:38688
 msgid "An error occurred while creating the template."
 msgstr "Une erreur est apparue lors de la création du gabarit."
 
-#: wp-includes/js/dist/edit-site.js:26161
-#: wp-includes/js/dist/edit-site.js:27971
+#: wp-includes/js/dist/edit-site.js:36887
+#: wp-includes/js/dist/edit-site.js:38700
 msgid "Add template"
 msgstr "Ajouter gabarit"
 
 #. translators: %s: Name of the post type e.g: "Post".
-#: wp-includes/js/dist/edit-site.js:26165
-#: wp-includes/js/dist/edit-site.js:27975
+#: wp-includes/js/dist/edit-site.js:36891
+#: wp-includes/js/dist/edit-site.js:38704
 msgid "Add template: %s"
 msgstr "Ajouter gabarit : %s"
 
-#: wp-includes/js/dist/edit-site.js:26169
-#: wp-includes/js/dist/edit-site.js:27979
+#: wp-includes/js/dist/edit-site.js:36895
+#: wp-includes/js/dist/edit-site.js:38708
 msgid "Create custom template"
 msgstr "Créer un gabarit personnalisé"
 
-#: wp-includes/js/dist/edit-site.js:26192
-#: wp-includes/js/dist/edit-site.js:28002
+#: wp-includes/js/dist/edit-site.js:36918
+#: wp-includes/js/dist/edit-site.js:38731
 msgid "Select what the new template should apply to:"
 msgstr "Sélectionner ce sur quoi le nouveau gabarit devrait être appliquer à :"
 
-#: wp-includes/js/dist/edit-site.js:26213
-#: wp-includes/js/dist/edit-site.js:28023
+#: wp-includes/js/dist/edit-site.js:36939
+#: wp-includes/js/dist/edit-site.js:38752
 msgid "Custom template"
 msgstr "Gabarit personnalisé"
 
-#: wp-includes/js/dist/edit-site.js:26224
-#: wp-includes/js/dist/edit-site.js:28034
+#: wp-includes/js/dist/edit-site.js:36950
+#: wp-includes/js/dist/edit-site.js:38763
 msgid "A custom template can be manually applied to any post or page."
 msgstr ""
 "Un gabarit personnalisé peut être appliqué manuellement à toute publication."
 
-#: wp-includes/js/dist/edit-site.js:26366
+#: wp-includes/js/dist/edit-site.js:37093
 msgid "Empty template"
 msgstr "Gabarit vide"
 
-#: wp-includes/js/dist/edit-site.js:26379
+#: wp-includes/js/dist/edit-site.js:37106
 msgid "Description"
 msgstr "Description"
 
-#: wp-includes/js/dist/edit-site.js:26424
-#: wp-includes/js/dist/edit-site.js:28828
+#: wp-includes/js/dist/edit-site.js:37151
 msgid "Status"
 msgstr "Statut"
 
-#: wp-includes/js/dist/edit-site.js:26429
+#: wp-includes/js/dist/edit-site.js:37156
 msgctxt "template"
 msgid "Active when used"
 msgstr "Actif lorsqu’utilisé"
 
-#: wp-includes/js/dist/edit-site.js:26429
+#: wp-includes/js/dist/edit-site.js:37156
 msgctxt "template"
 msgid "Active"
 msgstr "Actif"
 
-#: wp-includes/js/dist/edit-site.js:26432
+#: wp-includes/js/dist/edit-site.js:37159
 msgctxt "template"
 msgid "Inactive"
 msgstr "Inactif"
 
-#: wp-includes/js/dist/edit-site.js:26441
+#: wp-includes/js/dist/edit-site.js:37168
 msgid "Compatible Theme"
 msgstr "Thème compatible"
 
-#: wp-includes/js/dist/edit-site.js:26455
+#: wp-includes/js/dist/edit-site.js:37182
 msgid "Template Type"
 msgstr "Type de gabarit"
 
-#: wp-includes/js/dist/edit-site.js:26463
+#: wp-includes/js/dist/edit-site.js:37190
 msgctxt "template type"
 msgid "Custom"
 msgstr "Personnalisé"
 
-#: wp-includes/js/dist/edit-site.js:28428
-msgid "All items"
-msgstr "Tous les éléments"
-
-#: wp-includes/js/dist/edit-site.js:28434
-msgid "Published"
-msgstr "Publié"
-
-#: wp-includes/js/dist/edit-site.js:28450
-msgid "Scheduled"
-msgstr "Planifié"
-
-#: wp-includes/js/dist/edit-site.js:28466
-msgid "Drafts"
-msgstr "Brouillons"
-
-#: wp-includes/js/dist/edit-site.js:28482
-msgid "Pending"
-msgstr "En attente"
-
-#: wp-includes/js/dist/edit-site.js:28498
-msgid "Private"
-msgstr "Privé"
-
-#: wp-includes/js/dist/edit-site.js:28514
-msgid "Trash"
-msgstr "Corbeille"
-
-#: wp-includes/js/dist/edit-site.js:28663
+#: wp-includes/js/dist/edit-site.js:39147
 msgid "An error occurred while creating the item."
 msgstr "Une erreur est apparue lors de la création de l’élément."
 
 #. translators: %s: post type singular_name label e.g: "Page".
-#: wp-includes/js/dist/edit-site.js:28676
+#: wp-includes/js/dist/edit-site.js:39160
 msgid "Draft new: %s"
 msgstr "Rédiger un nouveau brouillon: %s"
 
-#: wp-includes/js/dist/edit-site.js:28686
+#: wp-includes/js/dist/edit-site.js:39169
 msgid "Title"
 msgstr "Titre"
 
-#: wp-includes/js/dist/edit-site.js:28688
+#: wp-includes/js/dist/edit-site.js:39171
 msgid "No title"
 msgstr "Sans titre"
 
-#: wp-includes/js/dist/edit-site.js:28710
+#: wp-includes/js/dist/edit-site.js:39193
 msgid "Create draft"
 msgstr "Créer un brouillon"
 
-#: wp-includes/js/dist/edit-site.js:28843
-msgid "Discussion"
-msgstr "Discussion"
-
-#: wp-includes/js/dist/edit-site.js:28935
+#: wp-includes/js/dist/edit-site.js:39390
 msgid "Done"
 msgstr "Fait"
 
-#: wp-includes/js/dist/edit-site.js:29299
-msgid "Media"
-msgstr "Médias"
-
-#: wp-includes/js/dist/edit-site.js:29324
+#: wp-includes/js/dist/edit-site.js:39784
 msgid "Preview your website's visual identity: colors, typography, and blocks."
 msgstr ""
 "Prévisualiser l’identité visuelle de votre site Web : couleurs, typographie, "
 "et blocs."
 
-#: wp-includes/js/dist/edit-site.js:29356
+#: wp-includes/js/dist/edit-site.js:39816
 msgid "The requested page could not be found. Please check the URL."
 msgstr "La page demandée n’a pas pu être trouvée. Merci de vérifier l’URL."
