@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: Retraceur - 5.0.0 - Administration\n"
 "Report-Msgid-Bugs-To: https://github.com/retraceur/coeur/issues\n"
 "POT-Creation-Date: 2026-12-13T01:31:41+00:00\n"
-"PO-Revision-Date: 2026-12-14 13:43+0100\n"
+"PO-Revision-Date: 2026-12-15 19:31+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: fr\n"
@@ -13255,7 +13255,7 @@ msgstr "Thèmes"
 
 #: wp-admin/menu.php:178 wp-admin/theme-install.php:34
 msgid "Discover Themes"
-msgstr "Découvrir des thèmes"
+msgstr "Découverte des thèmes"
 
 #: wp-admin/menu.php:182
 msgctxt "site editor menu item"
