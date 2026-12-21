@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Retraceur 5.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/retraceur/coeur/issues\n"
-"POT-Creation-Date: 2026-12-13T01:28:53+00:00\n"
-"PO-Revision-Date: 2026-12-15 03:34+0100\n"
+"POT-Creation-Date: 2026-12-21T07:19:43+00:00\n"
+"PO-Revision-Date: 2026-12-21 21:11+0100\n"
 "Last-Translator: \n"
 "Language-Team: Retraceur <retraceur@proton.me>\n"
 "Language: fr_FR\n"
@@ -52,8 +52,8 @@ msgstr ""
 #: wp-includes/js/dist/upload-media.js:2027
 msgid "Chrome or Edge might, or you can upload a JPEG instead."
 msgstr ""
-"Chrome ou Edge le permettent peut-être, mais vous pouvez aussi téléverser "
-"un fichier JPEG à la place."
+"Chrome ou Edge le permettent peut-être, mais vous pouvez aussi téléverser un "
+"fichier JPEG à la place."
 
 #: wp-includes/js/dist/upload-media.js:2029
 msgid "You can upload a JPEG instead."
@@ -70,8 +70,8 @@ msgstr ""
 #: wp-includes/js/dist/upload-media.js:2041
 msgid "Firefox can't read HEIC photos, so we couldn't convert this one."
 msgstr ""
-"Firefox ne prend pas en charge les photos au format HEIC ; nous n'avons "
-"donc pas pu convertir celle-ci."
+"Firefox ne prend pas en charge les photos au format HEIC ; nous n'avons donc "
+"pas pu convertir celle-ci."
 
 #. translators: %s: browser name, e.g. "Chrome".
 #: wp-includes/js/dist/upload-media.js:2047
@@ -115,8 +115,8 @@ msgid ""
 "The web server cannot generate responsive image sizes for this image. "
 "Convert it to JPEG or PNG before uploading."
 msgstr ""
-"Le serveur web ne peut pas générer de tailles d'image adaptatives pour "
-"cette image. Convertissez-la au format JPEG ou PNG avant de la téléverser."
+"Le serveur web ne peut pas générer de tailles d'image adaptatives pour cette "
+"image. Convertissez-la au format JPEG ou PNG avant de la téléverser."
 
 #: wp-includes/js/dist/upload-media.js:3537
 msgid "Could not finalize the upload."
