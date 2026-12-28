@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Retraceur - 5.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/retraceur/coeur/issues\n"
-"POT-Creation-Date: 2026-12-26T21:36:43+00:00\n"
-"PO-Revision-Date: 2026-12-26 23:20+0100\n"
+"POT-Creation-Date: 2026-12-28T15:20:02+00:00\n"
+"PO-Revision-Date: 2026-12-28 16:28+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: fr\n"
@@ -1225,12 +1225,11 @@ msgstr "Compositions"
 msgid "Thumbnail"
 msgstr "Miniature"
 
-#: wp-includes/block-editor.php:175 wp-includes/class-wp-theme-json.php:5522 wp-includes/media-template.php:919 wp-includes/media-template.php:999 wp-includes/media-template.php:1190 wp-includes/media.php:4753
+#: wp-includes/block-editor.php:175 wp-includes/class-wp-theme-json.php:5530 wp-includes/media-template.php:919 wp-includes/media-template.php:999 wp-includes/media-template.php:1190 wp-includes/media.php:4753
 msgid "Medium"
 msgstr "Moyenne"
 
-#. translators: %s: Digit to indicate multiple of sizing, eg. 2X-Large.
-#: wp-includes/block-editor.php:176 wp-includes/class-wp-theme-json.php:5540 wp-includes/media-template.php:920 wp-includes/media-template.php:1000 wp-includes/media-template.php:1191 wp-includes/media.php:4754
+#: wp-includes/block-editor.php:176 wp-includes/class-wp-theme-json.php:5546 wp-includes/media-template.php:920 wp-includes/media-template.php:1000 wp-includes/media-template.php:1191 wp-includes/media.php:4754
 msgid "Large"
 msgstr "Grande"
 
@@ -1911,18 +1910,20 @@ msgstr "Aller à la note de bas de page %1$d"
 msgid "Footnotes"
 msgstr "Notes de bas de page"
 
-#: wp-includes/blocks/gallery.php:550
+#. translators: %1$s: current image index, %2$s: total number of images
+#: wp-includes/blocks/gallery.php:545
 #, php-format
 msgid "Enlarged image %1$s of %2$s"
 msgstr "Agrandir l‘image %1$s de %2$s"
 
-#: wp-includes/blocks/gallery.php:552
+#. translators: %1$s: current image index, %2$s: total number of images, %3$s: Image alt text
+#: wp-includes/blocks/gallery.php:553
 #, php-format
 msgid "Enlarged image %1$s of %2$s: %3$s"
 msgstr "Agrandir l‘image %1$s de %2$s: %3$s"
 
 #. translators: %1$s: current image index, %2$s: total number of images
-#: wp-includes/blocks/gallery.php:554
+#: wp-includes/blocks/gallery.php:567
 #, php-format
 msgid "Enlarge %1$s of %2$s"
 msgstr "Élargir %1$s de %2$s"
@@ -3467,11 +3468,12 @@ msgctxt "Title of a Navigation menu"
 msgid "Navigation"
 msgstr "Navigation"
 
-#: wp-includes/class-wp-object-cache.php:158
+#: wp-includes/class-wp-object-cache.php:157
 msgid "Cache key must not be an empty string."
 msgstr "La clé du cache ne doit pas être une chaîne vide."
 
-#: wp-includes/class-wp-object-cache.php:160
+#. translators: %s: The type of the given cache key.
+#: wp-includes/class-wp-object-cache.php:161
 #, php-format
 msgid "Cache key must be an integer or a non-empty string, %s given."
 msgstr "La clé de cache doit être un entier ou une chaîne non-vide, avec le type %s renseigné."
@@ -4538,17 +4540,18 @@ msgstr ""
 msgid "Some of the %1$s %2$s values are invalid"
 msgstr "Certaines des valeurs %1$s %2$s sont invalides"
 
-#. translators: %s: Digit to indicate multiple of sizing, eg. 2X-Small.
-#: wp-includes/class-wp-theme-json.php:5503
+#: wp-includes/class-wp-theme-json.php:5501
 msgid "Small"
 msgstr "Petite"
 
-#: wp-includes/class-wp-theme-json.php:5503
+#. translators: %s: Digit to indicate multiple of sizing, eg. 2X-Small.
+#: wp-includes/class-wp-theme-json.php:5505
 #, php-format
 msgid "%sX-Small"
 msgstr "%sx plus petit"
 
-#: wp-includes/class-wp-theme-json.php:5540
+#. translators: %s: Digit to indicate multiple of sizing, eg. 2X-Large.
+#: wp-includes/class-wp-theme-json.php:5550
 #, php-format
 msgid "%sX-Large"
 msgstr "%sx plus grand"
@@ -8891,7 +8894,7 @@ msgstr "La route demandée ne prend pas en charge les demandes par lots."
 msgid "The handler for the route is invalid"
 msgstr "Le gestionnaire de route n’est pas valide"
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:93 wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:947
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:93 wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:954
 msgid "The type of Retraceur repository."
 msgstr "Le type du dépôt compatible avec Retraceur."
 
@@ -8907,7 +8910,7 @@ msgstr "Le nom complet du dépôt (au format « propriétaire/dépôt »)."
 msgid "Scope under which the request is made; determines fields present in response."
 msgstr "Le contexte dans lequel la demande est faite ; cela détermine les champs renvoyés."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:143 wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:730
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:143 wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:737
 msgid "The repository full name."
 msgstr "Le nom complet du dépôt."
 
@@ -8919,7 +8922,7 @@ msgstr "Le numéro de version à installer."
 msgid "The asset download URL."
 msgstr "L’URL de téléchargement de la ressource."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:210 wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:924
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:210 wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:931
 msgid "The SHA256 digest of the asset (sha256:abc123...)."
 msgstr "Le hachage SHA256 de l'élément (sha256:abc123...)."
 
@@ -8947,155 +8950,159 @@ msgstr "URL de paquet invalide. Les paquets ne peuvent être téléchargés qu�
 msgid "Installation failed."
 msgstr "L’installation a échoué."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:476
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:482
 msgid "Installation successful."
 msgstr "L’installation a été complétée."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:494
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:501
 msgid "Please provide the repository fullname."
 msgstr "Merci de fournir le nom complet du dépôt."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:594
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:601
 msgid "Unknown author."
 msgstr "Auteur·rice inconnu·e."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:720
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:727
 msgid "The repository GitHub ID."
 msgstr "L’identifiant du dépôt sur GitHub."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:725
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:732
 msgid "The repository short name."
 msgstr "Le nom court du dépôt."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:735
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:742
 msgid "The repository GitHub URL."
 msgstr "L’adresse URL du dépôt sur GitHub."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:742
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:749
 msgid "The repository description."
 msgstr "La description du dépôt."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:747
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:754
 msgid "The repository owner."
 msgstr "Le propriétaire du dépôt."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:752
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:759
 msgid "The repository owner’s avatar."
 msgstr "L’image de profil du propriétaire du dépôt sur GitHub."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:759
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:766
 msgid "The repository owner’s GitHub URL."
 msgstr "L’adresse URL du propriétaire du dépôt sur GitHub."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:766
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:773
 msgid "URL to the open graph image representing the repository."
 msgstr "Adresse URL de l’image « open graph » représentant le dépôt."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:773
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:780
 msgid "The date when the repository was last updated."
 msgstr "La date de dernière modification du dépôt."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:779
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:786
 msgid "The star rating of the repository."
 msgstr "La notation en nombre d’étoiles du dépôt."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:784
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:791
 msgid "The number of opened issues for the repository."
 msgstr "Nombre de rapports d’anomalies ouverts concernant le dépôt."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:789
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:796
 msgid "The default branch name."
 msgstr "Le nom de la branche par défaut."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:794
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:801
 msgid "Whether the repository is already installed."
 msgstr "Détermine si le dépôt est déjà installé."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:819
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:826
 msgid "The list of repositories."
 msgstr "La liste des dépôts."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:825
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:832
 msgid "The total number of matching repositories."
 msgstr "Le nombre total de dépôts correspondants."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:831
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:838
 msgid "The total number of pages available."
 msgstr "Le nombre total de pages disponibles."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:854
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:861
 msgid "The type of Retraceur repositories to fetch."
 msgstr "Le type de dépôts compatibles avec Retraceur à récupérer."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:861
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:868
 msgid "Sorts the results of your query by how recently the items were updated or number of stars."
 msgstr "Trie les résultats de la requête selon la récence de la mise à jour des éléments ou le nombre d’étoiles."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:868
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:875
 msgid "Determines whether the first search result returned is the highest number of matches (desc) or lowest number of matches (asc). This parameter is ignored unless you provide sort."
 msgstr "Détermine si les premiers résultats de recherche retournés représentent les correspondances les plus importantes (dégressif) ou celles qui sont les plus faibles (progressif). Ce paramètre est ignoré tant que la manière de trier n’est pas fournie."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:897
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:904
 msgid "The release title."
 msgstr "Le nom de la version."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:902
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:909
 msgid "The repository release version number."
 msgstr "Le numéro de version du dépôt."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:907
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:914
 msgid "The repository release note."
 msgstr "La note de version du dépôt."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:912
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:919
 msgid "The URL to the release page."
 msgstr "L’URL de la page de la version."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:918
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:925
 msgid "The URL to download the release zip asset."
 msgstr "L’adresse URL à partir de laquelle télécharger la ressource au format Zip."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:953
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:960
 msgid "The minimum required version of Retraceur."
 msgstr "Version minimale de Retraceur requise."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:958
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:965
 msgid "The minimum required version of PHP."
 msgstr "Version minimale de PHP requise."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:963
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:970
 msgid "The version of Retraceur the latest release was tested with, as declared by its author."
 msgstr "La version de Retraceur avec laquelle la dernière version a été testée, telle qu'indiquée par son auteur·rice."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:969
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:976
 msgid "The list of repository dependencies."
 msgstr "La liste des dépendances du dépôt."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:975
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:982
 msgid "The type of the dependency."
 msgstr "Le type de la dépendance."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:980
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:987
 msgid "The repository full name of the dependency."
 msgstr "Le nom complet du dépôt de la dépendance (au format `propriétaire/dépôt`)."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:984
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:991
 msgid "The version constraint the dependency must satisfy."
 msgstr "La contrainte de version à laquelle la dépendance doit satisfaire."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:1016
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:1023
 msgid "Whether the repository was installed."
 msgstr "Indique si le dépôt a été installé."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:1022
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:1029
 msgid "The result of the installation."
 msgstr "Le résultat de l’installation."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:1028
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:1035
 msgid "The URL to activate the installed repository. Empty when it cannot be found."
 msgstr "L’URL permettant d’activer le dépôt installé. Laissez ce champ vide s’il est introuvable."
 
-#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:1051
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:1041
+msgid "Why the parent theme could not be installed. Empty when there is no issue."
+msgstr "La raison pour laquelle le thème parent n'a pas pu être installé. Ce champ reste vide lorsqu'il n'y a pas de problème."
+
+#: wp-includes/rest-api/endpoints/class-retraceur-rest-discovery-controller.php:1064
 msgid "The repository changelog rendered as HTML."
 msgstr "Le journal des évolutions du dépôt encodé en HTML."
 
