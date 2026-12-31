@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Retraceur 5.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/retraceur/coeur/issues\n"
-"POT-Creation-Date: 2026-12-21T07:18:35+00:00\n"
-"PO-Revision-Date: 2026-12-21 20:58+0100\n"
+"POT-Creation-Date: 2026-12-31T00:41:00+00:00\n"
+"PO-Revision-Date: 2026-12-31 01:53+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: fr_FR\n"
@@ -22,103 +22,78 @@ msgid_plural "%s updates available"
 msgstr[0] "%s mise à jour disponible"
 msgstr[1] "%s mises à jour disponibles"
 
-#: wp-admin/js/updates.js:610
-msgid "Checking plugin dependencies... please wait."
-msgstr "Vérifications des dépendances de l’extension… Merci de patienter."
-
-#: wp-admin/js/updates.js:637
-msgid "Plugin dependencies check completed successfully."
-msgstr "Vérification des dépendances de l’extension complétée avec succès."
-
-#: wp-admin/js/updates.js:640 wp-admin/js/updates.js:684
-msgctxt "plugin"
-msgid "Activate"
-msgstr "Activer"
-
-#. translators: %s: Plugin name.
-#: wp-admin/js/updates.js:643
-msgctxt "plugin"
-msgid "Activate %s"
-msgstr "Activer %s"
-
-#. translators: 1: Plugin name, 2. The reason the plugin cannot be activated.
-#: wp-admin/js/updates.js:687
-msgctxt "plugin"
-msgid "Cannot activate %1$s. %2$s"
-msgstr "L’activation de %1$s n’a pas été possible. %2$s"
-
-#. translators: %s: Error string for a failed activation.
-#: wp-admin/js/updates.js:699 wp-admin/js/updates.js:1265
-msgid "Activation failed: %s"
-msgstr "L’activation a échoué : %s"
-
-#: wp-admin/js/updates.js:1226
+#: wp-admin/js/updates.js:1141
 msgid "An error occurred during the update process. Please try again."
 msgstr ""
 "Une erreur est apparue lors de l’opération de la mise à jour. Merci de "
 "recharger la page et d’essayer à nouveau."
 
 #. translators: %s: Error string for a failed update.
-#: wp-admin/js/updates.js:1228 wp-admin/js/updates.js:1250
+#: wp-admin/js/updates.js:1143 wp-admin/js/updates.js:1165
 msgid "Update failed: %s"
 msgstr "La mise à jour a échouée : %s"
 
-#: wp-admin/js/updates.js:1236
+#: wp-admin/js/updates.js:1151
 msgid "An error has occurred. Please reload the page and try again."
 msgstr ""
 "Une erreur est apparue. Merci de recharger la page et d’essayer à nouveau."
 
-#: wp-admin/js/updates.js:1240
+#: wp-admin/js/updates.js:1155
 msgid "Connection lost or the server is busy. Please try again later."
 msgstr ""
 "La connexion a été perdue ou le serveur est trop sollicité. Merci de "
 "réessayer plus tard."
 
 #. translators: %s: Error string for a failed installation.
-#: wp-admin/js/updates.js:1255
+#: wp-admin/js/updates.js:1170
 msgid "Installation failed: %s"
 msgstr "L’installation a échoué : %s"
 
 #. translators: %s: Error string for a failed dependencies check.
-#: wp-admin/js/updates.js:1260
+#: wp-admin/js/updates.js:1175
 msgid "Dependencies check failed: %s"
 msgstr "La vérification des dépendances a échoué : %s"
 
+#. translators: %s: Error string for a failed activation.
+#: wp-admin/js/updates.js:1180
+msgid "Activation failed: %s"
+msgstr "L’activation a échoué : %s"
+
 #. translators: %s: Error string for a failed deletion.
-#: wp-admin/js/updates.js:1270
+#: wp-admin/js/updates.js:1185
 msgid "Deletion failed: %s"
 msgstr "La suppression a échoué : %s"
 
-#: wp-admin/js/updates.js:1294
+#: wp-admin/js/updates.js:1209
 msgid "Update failed."
 msgstr "La mise à jour a échouée."
 
-#: wp-admin/js/updates.js:1318
+#: wp-admin/js/updates.js:1233
 msgid "Updates may not complete if you navigate away from this page."
 msgstr "Les mises à jour peuvent être incomplètes si vous quittez cette page."
 
-#: wp-admin/js/updates.js:1400
+#: wp-admin/js/updates.js:1315
 msgid "Update canceled."
 msgstr "Mise à jour annulée."
 
-#: wp-admin/js/updates.js:1464
+#: wp-admin/js/updates.js:1379
 msgid "Search Results"
 msgstr "Résultats de recherche"
 
-#: wp-admin/js/updates.js:1487
+#: wp-admin/js/updates.js:1402
 msgid "You do not appear to have any plugins available at this time."
 msgstr "Vous ne semblez pas avoir d’extension disponible à ce jour."
 
 #. translators: %s: Number of plugins.
-#: wp-admin/js/updates.js:1492 wp-admin/js/updates.js:1588
+#: wp-admin/js/updates.js:1407 wp-admin/js/updates.js:1503
 msgid "Number of plugins found: %d"
 msgstr "Nombre d’extensions trouvées : %d"
 
 #. translators: %s: Search query.
-#: wp-admin/js/updates.js:1564
+#: wp-admin/js/updates.js:1479
 msgid "Search results for: %s"
 msgstr "Résultats de recherche pour : %s"
 
-#: wp-admin/js/updates.js:1583
+#: wp-admin/js/updates.js:1498
 msgid "No plugins found. Try a different search."
 msgstr "Aucune extension n’a été trouvée. Essayez une recherche différente."
