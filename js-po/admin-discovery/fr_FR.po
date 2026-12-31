@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Retraceur 5.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/retraceur/coeur/issues\n"
-"POT-Creation-Date: 2026-12-26T21:35:50+00:00\n"
-"PO-Revision-Date: 2026-12-26 23:21+0100\n"
+"POT-Creation-Date: 2026-12-31T00:40:59+00:00\n"
+"PO-Revision-Date: 2026-12-31 01:52+0100\n"
 "Last-Translator: \n"
 "Language-Team: Retraceur <retraceur@proton.me>\n"
 "Language: fr_FR\n"
@@ -117,8 +117,8 @@ msgstr "Commencez par créer et publier un thème."
 
 #. translators: use the documentation URL of your language.
 #: wp-admin/js/discovery.js:11
-msgid "https://retraceur.github.io/themes/publish/"
-msgstr "https://retraceur.github.io/fr/themes/publish/"
+msgid "https://retraceur.github.io/theme/publish/"
+msgstr "https://retraceur.github.io/fr/theme/publish/"
 
 #. Translators: 1: Retraceur version the author tested the release with, 2: running Retraceur version.
 #: wp-admin/js/discovery.js:12
