@@ -1,4 +1,4 @@
-# fr_FR
+# fr_FR translation for Retraceur
 
 [Retraceur](https://github.com/retraceur/coeur) french translations.
 
